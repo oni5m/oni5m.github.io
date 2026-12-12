@@ -1,0 +1,809 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Darlie Botanical Fresh — gentle botanical mint and sea-salt toothpaste for fresh breath, whitening and gum care. Student course project.">
+  <title>Darlie Botanical Fresh — Fresh breath from the botanical garden</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-page="home">
+  <a class="skip-link" href="#main" data-i18n="skipToContent">Skip to main content</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Darlie Botanical Fresh home">
+        <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+        <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation" data-i18n-aria="mainNavLabel">
+        <a href="index.html#products" data-i18n="navProducts">Products</a>
+        <a href="shop.html" data-i18n="navShop">Shop by need</a>
+        <a href="index.html#bundles" data-i18n="navOffers">Offers &amp; bundles</a>
+      </nav>
+      <div class="header-actions">
+        <form class="search-form" id="searchForm" role="search" data-i18n-aria="searchAria">
+          <img src="./assets/icons/search.svg" alt="" width="17" height="17">
+          <input type="search" name="q" data-i18n-placeholder="searchPlaceholder" placeholder="Search products…" aria-label="Search products">
+        </form>
+        <button class="lang-btn" id="langToggle" type="button" data-i18n-aria="langAria" aria-label="Switch language">
+          <img src="./assets/icons/globe.svg" alt="" width="18" height="18"><span id="langLabel">EN</span>
+        </button>
+        <button class="bag-btn" id="bagOpen" type="button" data-i18n-aria="bagAria" aria-label="Open shopping bag">
+          <img src="./assets/icons/bag.svg" alt="" width="22" height="22">
+          <span class="bag-badge" id="bagBadge" hidden>0</span>
+        </button>
+        <button class="bag-btn user-btn" id="userOpen" type="button" data-i18n-aria="userAria" aria-label="Open account panel">
+          <img src="./assets/icons/user.svg" alt="" width="22" height="22">
+          <span class="user-avatar" id="userAvatar" hidden></span>
+        </button>
+        <button class="menu-btn" id="menuToggle" type="button" data-i18n-aria="menuAria" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+          <img src="./assets/icons/menu.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav aria-label="Mobile navigation" data-i18n-aria="mobileMenuLabel">
+        <a href="index.html#products" data-i18n="navProducts">Products</a>
+        <a href="shop.html" data-i18n="navShop">Shop by need</a>
+        <a href="index.html#bundles" data-i18n="navOffers">Offers &amp; bundles</a>
+      </nav>
+      <form class="search-form" id="searchFormMobile" role="search" data-i18n-aria="searchAria">
+        <img src="./assets/icons/search.svg" alt="" width="17" height="17">
+        <input type="search" name="q" data-i18n-placeholder="searchPlaceholder" placeholder="Search products…" aria-label="Search products">
+      </form>
+      <button class="lang-btn" id="langToggleMobile" type="button" data-i18n-aria="langAria" aria-label="Switch language">
+        <img src="./assets/icons/globe.svg" alt="" width="18" height="18"><span id="langLabelMobile">EN</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== Hero ===================== -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow" data-i18n="heroEyebrow">Botanical oral care</p>
+          <h1 data-i18n="heroTitle">Fresh breath, straight from the botanical garden.</h1>
+          <p class="hero-intro" data-i18n="heroIntro">Botanical mint and sea-salt whitening in one gentle formula.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="shop.html" data-i18n="heroCta">Shop the series</a>
+            <a class="btn btn-secondary btn-lg" href="shop.html?need=fresh-breath" data-i18n="heroSecondary">Find your match</a>
+          </div>
+          <ul class="hero-trust">
+            <li>
+              <span class="stars" aria-hidden="true">
+                <img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15">
+              </span>
+              <span data-i18n="heroTrustRating">4.8 average rating</span>
+            </li>
+            <li><img src="./assets/icons/truck.svg" alt="" width="18" height="18"><span data-i18n="heroTrustDelivery">Free delivery over €25</span></li>
+            <li><img src="./assets/icons/return.svg" alt="" width="18" height="18"><span data-i18n="heroTrustReturns">30-day easy returns</span></li>
+          </ul>
+        </div>
+        <div class="hero-media">
+          <div class="carousel" id="heroCarousel" aria-roledescription="carousel" data-i18n-aria="carouselLabel" aria-label="Product highlights">
+            <div class="carousel-track" id="carouselTrack">
+              <div class="carousel-slide">
+                <img src="./assets/images/hero-botanical.svg" alt="Botanical mint toothpaste tube surrounded by fresh green leaves" width="720" height="600">
+                <p class="carousel-caption" data-i18n="carSlide1">Botanical mint, grown for fresh breath</p>
+              </div>
+              <div class="carousel-slide">
+                <img src="./assets/images/product-sea-salt-whitening.svg" alt="Sea salt whitening toothpaste tube with blue botanical accents" width="720" height="600">
+                <p class="carousel-caption" data-i18n="carSlide2">Sea-salt whitening, gentle daily care</p>
+              </div>
+              <div class="carousel-slide">
+                <img src="./assets/images/bundle-family.svg" alt="Family pack bundle with two toothpaste tubes" width="720" height="600">
+                <p class="carousel-caption" data-i18n="carSlide3">Family bundles — save up to 17%</p>
+              </div>
+            </div>
+            <button class="carousel-arrow prev" id="carPrev" type="button" data-i18n-aria="prevSlide" aria-label="Previous slide">
+              <img src="./assets/icons/chevron-right.svg" alt="" style="transform:rotate(180deg)">
+            </button>
+            <button class="carousel-arrow next" id="carNext" type="button" data-i18n-aria="nextSlide" aria-label="Next slide">
+              <img src="./assets/icons/chevron-right.svg" alt="">
+            </button>
+            <div class="carousel-dots" id="carDots" role="tablist" aria-label="Carousel slides"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Need chips ===================== -->
+    <section class="need-strip" aria-labelledby="needTitle">
+      <div class="container">
+        <h2 class="section-title" id="needTitle" data-i18n="needTitle">Shop by need</h2>
+        <div class="chip-row" id="homeChips" style="margin-top:14px"></div>
+      </div>
+    </section>
+
+    <!-- ===================== Featured products ===================== -->
+    <section class="section" id="products" aria-labelledby="featuredTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="featuredTitle" data-i18n="featuredTitle">Featured botanical care</h2>
+          <a class="text-link" href="shop.html" data-i18n="viewAll">View all products</a>
+        </div>
+        <div class="product-grid" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== Bundles ===================== -->
+    <section class="section section-mint" id="bundles" aria-labelledby="bundlesTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="bundlesTitle" data-i18n="bundleTitle">Offers &amp; bundles</h2>
+            <p class="section-sub" data-i18n="bundleSub">Stock up and save with curated sets for the whole family.</p>
+          </div>
+        </div>
+        <div class="bundle-grid" id="bundleGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== Info strip ===================== -->
+    <section class="info-strip" aria-label="Service highlights">
+      <div class="container info-grid">
+        <div class="info-item">
+          <img src="./assets/icons/truck.svg" alt="">
+          <div><h3 data-i18n="infoDeliveryTitle">Free delivery</h3><p data-i18n="infoDeliveryText">Free standard delivery on orders over €25.</p></div>
+        </div>
+        <div class="info-item">
+          <img src="./assets/icons/return.svg" alt="">
+          <div><h3 data-i18n="infoReturnsTitle">Easy returns</h3><p data-i18n="infoReturnsText">Changed your mind? Return within 30 days.</p></div>
+        </div>
+        <div class="info-item">
+          <img src="./assets/icons/shield.svg" alt="">
+          <div><h3 data-i18n="infoBundleTitle">Bundle savings</h3><p data-i18n="infoBundleText">Save up to 17% with curated multi-packs.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Video placeholder ===================== -->
+    <section class="section video-section" aria-labelledby="videoTitle">
+      <div class="container video-wrap">
+        <div class="video-poster">
+          <img src="./assets/images/hero-botanical.svg" alt="Botanical Fresh brand video poster">
+          <button class="play-btn" id="videoPlay" type="button" aria-label="Play brand video">
+            <svg viewBox="0 0 24 24" width="28" height="28" aria-hidden="true"><path d="M8 5.5v13l11-6.5z" fill="#1F6F5C"/></svg>
+          </button>
+        </div>
+        <div class="video-copy">
+          <h2 id="videoTitle" data-i18n="videoTitle">See the botanical line in action</h2>
+          <p data-i18n="videoCaption">A short captioned brand video — replace the placeholder with your own MP4.</p>
+          <p class="video-note" data-i18n="videoNote">Tip: place your video at assets/video/botanical.mp4 and update the poster.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+          <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+        </a>
+        <p data-i18n="footerNote">Student course project — demo store, no real payment.</p>
+        <form class="newsletter" id="newsletterForm" novalidate>
+          <input type="email" name="email" data-i18n-placeholder="footerNewsletterPh" placeholder="Your email address" aria-label="Email address" required>
+          <button class="btn btn-primary" type="submit" data-i18n="footerSubscribe">Subscribe</button>
+        </form>
+      </div>
+      <nav aria-label="Products">
+        <h3 data-i18n="footerProducts">Products</h3>
+        <ul>
+          <li><a href="product.html?id=fresh-mint">Botanical Fresh Mint</a></li>
+          <li><a href="product.html?id=overnight-repair">Overnight Repair</a></li>
+          <li><a href="product.html?id=sea-salt-whitening">Sea Salt Whitening</a></li>
+          <li><a href="product.html?id=sensitive-gum">Sensitive Gum Care</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Shop by need">
+        <h3 data-i18n="footerNeeds">Shop by need</h3>
+        <ul>
+          <li><a href="shop.html?need=fresh-breath">Fresh breath</a></li>
+          <li><a href="shop.html?need=whitening">Whitening</a></li>
+          <li><a href="shop.html?need=gum-care">Gum care</a></li>
+          <li><a href="shop.html?need=sensitive-relief">Sensitive relief</a></li>
+          <li><a href="shop.html?need=overnight-repair">Overnight repair</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Offers and support">
+        <h3 data-i18n="footerOffers">Offers &amp; support</h3>
+        <ul>
+          <li><a href="index.html#bundles" data-i18n="bundleTitle">Offers &amp; bundles</a></li>
+          <li><a href="shop.html" data-i18n="navShop">Shop by need</a></li>
+          <li><a href="index.html#main" data-i18n="freeDelivery">Free delivery over €25</a></li>
+          <li><a href="index.html#main" data-i18n="easyReturns">30-day returns on unopened items</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span data-i18n="footerRights">© 2026 Darlie Botanical Fresh. Educational project.</span>
+      <span>Darlie Botanical Fresh · VSCode static site · GitHub Pages ready</span>
+    </div>
+  </footer>
+
+  <!-- ===================== Bag drawer ===================== -->
+  <div class="bag-overlay" id="bagOverlay" hidden></div>
+  <aside class="bag-drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-labelledby="bagTitle" hidden>
+    <div class="bag-head">
+      <h2 id="bagTitle" data-i18n="bagTitle">Your bag</h2>
+      <button class="bag-close" id="bagClose" type="button" data-i18n-aria="close" aria-label="Close bag">
+        <img src="./assets/icons/close.svg" alt="" width="20" height="20">
+      </button>
+    </div>
+    <div class="bag-items" id="bagItems" aria-live="polite"></div>
+    <div class="bag-foot">
+      <div class="bag-total"><span data-i18n="subtotal">Subtotal</span><strong id="bagTotal">€0.00</strong></div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn" type="button" data-i18n="checkout">Checkout</button>
+      <p class="bag-note" data-i18n="bagNote">Demo store — checkout is not connected to a payment provider.</p>
+    </div>
+  </aside>
+
+  <!-- ===================== User account drawer ===================== -->
+  <div class="bag-overlay" id="userOverlay" hidden></div>
+  <aside class="bag-drawer user-drawer" id="userDrawer" role="dialog" aria-modal="true" aria-labelledby="userTitle" hidden>
+    <div class="bag-head">
+      <h2 id="userTitle" data-i18n="userTitle">My account</h2>
+      <button class="bag-close" id="userClose" type="button" data-i18n-aria="close" aria-label="Close account panel">
+        <img src="./assets/icons/close.svg" alt="" width="20" height="20">
+      </button>
+    </div>
+    <div class="user-body" id="userBody"></div>
+  </aside>
+
+  <!-- ===================== Mobile bag bar ===================== -->
+  <div class="mobile-bag-bar" id="mobileBagBar" hidden>
+    <button class="mbb-info" id="mbbOpen" type="button" aria-label="Open shopping bag">
+      <img src="./assets/icons/bag.svg" alt="" width="24" height="24">
+      <span><strong id="mbbCount">0</strong> <span id="mbbTotal">€0.00</span></span>
+    </button>
+    <button class="btn btn-primary" id="mbbCheckout" type="button" data-i18n="checkout">Checkout</button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="sr-only" id="liveRegion" aria-live="polite"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Darlie Botanical Fresh toothpaste product details — sizes, bundle price, reviews, delivery and returns.">
+  <title>Product — Darlie Botanical Fresh</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-page="product" class="page-product">
+  <a class="skip-link" href="#main" data-i18n="skipToContent">Skip to main content</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Darlie Botanical Fresh home">
+        <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+        <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation" data-i18n-aria="mainNavLabel">
+        <a href="index.html#products" data-i18n="navProducts">Products</a>
+        <a href="shop.html" data-i18n="navShop">Shop by need</a>
+        <a href="index.html#bundles" data-i18n="navOffers">Offers &amp; bundles</a>
+      </nav>
+      <div class="header-actions">
+        <form class="search-form" id="searchForm" role="search" data-i18n-aria="searchAria">
+          <img src="./assets/icons/search.svg" alt="" width="17" height="17">
+          <input type="search" name="q" data-i18n-placeholder="searchPlaceholder" placeholder="Search products…" aria-label="Search products">
+        </form>
+        <button class="lang-btn" id="langToggle" type="button" data-i18n-aria="langAria" aria-label="Switch language">
+          <img src="./assets/icons/globe.svg" alt="" width="18" height="18"><span id="langLabel">EN</span>
+        </button>
+        <button class="bag-btn" id="bagOpen" type="button" data-i18n-aria="bagAria" aria-label="Open shopping bag">
+          <img src="./assets/icons/bag.svg" alt="" width="22" height="22">
+          <span class="bag-badge" id="bagBadge" hidden>0</span>
+        </button>
+        <button class="bag-btn user-btn" id="userOpen" type="button" data-i18n-aria="userAria" aria-label="Open account panel">
+          <img src="./assets/icons/user.svg" alt="" width="22" height="22">
+          <span class="user-avatar" id="userAvatar" hidden></span>
+        </button>
+        <button class="menu-btn" id="menuToggle" type="button" data-i18n-aria="menuAria" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+          <img src="./assets/icons/menu.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav aria-label="Mobile navigation" data-i18n-aria="mobileMenuLabel">
+        <a href="index.html#products" data-i18n="navProducts">Products</a>
+        <a href="shop.html" data-i18n="navShop">Shop by need</a>
+        <a href="index.html#bundles" data-i18n="navOffers">Offers &amp; bundles</a>
+      </nav>
+      <form class="search-form" id="searchFormMobile" role="search" data-i18n-aria="searchAria">
+        <img src="./assets/icons/search.svg" alt="" width="17" height="17">
+        <input type="search" name="q" data-i18n-placeholder="searchPlaceholder" placeholder="Search products…" aria-label="Search products">
+      </form>
+      <button class="lang-btn" id="langToggleMobile" type="button" data-i18n-aria="langAria" aria-label="Switch language">
+        <img src="./assets/icons/globe.svg" alt="" width="18" height="18"><span id="langLabelMobile">EN</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <div class="container">
+      <nav class="breadcrumb" aria-label="Breadcrumb">
+        <a href="index.html" data-i18n="home">Home</a>
+        <span aria-hidden="true">/</span>
+        <a href="shop.html" data-i18n="breadcrumbShop">Shop by need</a>
+        <span aria-hidden="true">/</span>
+        <span aria-current="page" id="crumbName">Product</span>
+      </nav>
+    </div>
+
+    <!-- ===================== Product detail ===================== -->
+    <section class="section product-section" aria-labelledby="pName">
+      <div class="container product-layout">
+        <div class="product-gallery">
+          <div class="gallery-main">
+            <img id="galleryMain" src="./assets/images/product-fresh-mint.svg" alt="Darlie Botanical Fresh Mint toothpaste tube">
+          </div>
+          <div class="gallery-thumbs" id="galleryThumbs" role="tablist" aria-label="Product gallery"></div>
+        </div>
+
+        <div class="product-info">
+          <span class="card-tag" id="pTag">Fresh breath</span>
+          <h1 id="pName">Product</h1>
+          <div class="p-rating" id="pRating"></div>
+          <p class="p-short" id="pShort"></p>
+
+          <div class="p-price-row">
+            <strong class="p-price" id="pPrice">€0.00</strong>
+            <s class="product-compare" id="pCompare"></s>
+            <span class="save-badge" id="pSave" hidden></span>
+          </div>
+
+          <div class="p-bundle" id="pBundle"></div>
+
+          <fieldset class="p-selectors">
+            <legend data-i18n="sizeLabel">Size</legend>
+            <div class="size-options" id="sizeOptions"></div>
+          </fieldset>
+
+          <div class="qty-row">
+            <label class="qty-label" for="qtyInput" data-i18n="qty">Quantity</label>
+            <div class="qty-control">
+              <button type="button" id="qtyMinus" data-qty-btn="-1" aria-label="Decrease quantity"><img src="./assets/icons/minus.svg" alt=""></button>
+              <input type="number" id="qtyInput" value="1" min="1" max="99" inputmode="numeric" aria-label="Quantity">
+              <button type="button" id="qtyPlus" data-qty-btn="1" aria-label="Increase quantity"><img src="./assets/icons/plus.svg" alt=""></button>
+            </div>
+          </div>
+
+          <div class="p-actions">
+            <button class="btn btn-primary btn-lg" id="pAdd" type="button" data-add="fresh-mint">
+              <span data-add-label data-i18n="addToBag">Add to bag</span>
+            </button>
+            <button class="fav-btn fav-btn-lg" id="pFav" type="button" data-fav="fresh-mint" aria-pressed="false" data-i18n-aria="favAria" aria-label="Save to favourites">
+              <img src="./assets/icons/heart-outline.svg" alt="" width="22" height="22">
+            </button>
+          </div>
+
+          <ul class="p-benefits" id="pBenefits"></ul>
+
+          <div class="p-note" id="pNote">
+            <img src="./assets/icons/leaf.svg" alt="" width="22" height="22">
+            <p></p>
+          </div>
+
+          <ul class="p-delivery" id="pDelivery">
+            <li><img src="./assets/icons/truck.svg" alt=""><span data-i18n="freeDelivery">Free standard delivery over €25</span></li>
+            <li><img src="./assets/icons/return.svg" alt=""><span data-i18n="easyReturns">30-day returns on unopened items</span></li>
+            <li><img src="./assets/icons/shield.svg" alt=""><span data-i18n="securePay">Secure demo checkout</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Reviews ===================== -->
+    <section class="section section-mint" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <h2 id="reviewsTitle" data-i18n="reviewsTitle">Customer reviews</h2>
+        <div class="review-summary" id="reviewSummary"></div>
+        <ul class="review-list" id="reviewList"></ul>
+      </div>
+    </section>
+
+    <!-- ===================== FAQ + delivery ===================== -->
+    <section class="section" aria-labelledby="faqTitle">
+      <div class="container faq-layout">
+        <div>
+          <h2 id="faqTitle" data-i18n="faqTitle2">Frequently asked questions</h2>
+          <div class="accordion" id="faqAccordion"></div>
+        </div>
+        <div>
+          <h2 data-i18n="deliveryFaqTitle">Delivery &amp; returns</h2>
+          <div class="accordion" id="deliveryAccordion"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Related ===================== -->
+    <section class="section section-mint" aria-labelledby="relatedTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="relatedTitle" data-i18n="relatedTitle">Related products</h2>
+            <p class="section-sub" data-i18n="relatedSub">More botanical care you may like</p>
+          </div>
+          <a class="text-link" href="shop.html" data-i18n="viewAll">View all products</a>
+        </div>
+        <div class="product-grid" id="relatedGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+          <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+        </a>
+        <p data-i18n="footerNote">Student course project — demo store, no real payment.</p>
+        <form class="newsletter" id="newsletterForm" novalidate>
+          <input type="email" name="email" data-i18n-placeholder="footerNewsletterPh" placeholder="Your email address" aria-label="Email address" required>
+          <button class="btn btn-primary" type="submit" data-i18n="footerSubscribe">Subscribe</button>
+        </form>
+      </div>
+      <nav aria-label="Products">
+        <h3 data-i18n="footerProducts">Products</h3>
+        <ul>
+          <li><a href="product.html?id=fresh-mint">Botanical Fresh Mint</a></li>
+          <li><a href="product.html?id=overnight-repair">Overnight Repair</a></li>
+          <li><a href="product.html?id=sea-salt-whitening">Sea Salt Whitening</a></li>
+          <li><a href="product.html?id=sensitive-gum">Sensitive Gum Care</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Shop by need">
+        <h3 data-i18n="footerNeeds">Shop by need</h3>
+        <ul>
+          <li><a href="shop.html?need=fresh-breath">Fresh breath</a></li>
+          <li><a href="shop.html?need=whitening">Whitening</a></li>
+          <li><a href="shop.html?need=gum-care">Gum care</a></li>
+          <li><a href="shop.html?need=sensitive-relief">Sensitive relief</a></li>
+          <li><a href="shop.html?need=overnight-repair">Overnight repair</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Offers and support">
+        <h3 data-i18n="footerOffers">Offers &amp; support</h3>
+        <ul>
+          <li><a href="index.html#bundles" data-i18n="bundleTitle">Offers &amp; bundles</a></li>
+          <li><a href="shop.html" data-i18n="navShop">Shop by need</a></li>
+          <li><a href="index.html#main" data-i18n="freeDelivery">Free delivery over €25</a></li>
+          <li><a href="index.html#main" data-i18n="easyReturns">30-day returns on unopened items</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span data-i18n="footerRights">© 2026 Darlie Botanical Fresh. Educational project.</span>
+      <span>Darlie Botanical Fresh · VSCode static site · GitHub Pages ready</span>
+    </div>
+  </footer>
+
+  <!-- ===================== Sticky add-to-bag bar ===================== -->
+  <div class="product-sticky-bar" id="productStickyBar" hidden>
+    <div class="psb-price">
+      <strong id="psbPrice">€0.00</strong>
+      <span id="psbName"></span>
+    </div>
+    <button class="btn btn-primary" id="psbAdd" type="button">
+      <span data-add-label data-i18n="addToBag">Add to bag</span>
+    </button>
+  </div>
+
+  <!-- ===================== Bag drawer ===================== -->
+  <div class="bag-overlay" id="bagOverlay" hidden></div>
+  <aside class="bag-drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-labelledby="bagTitle" hidden>
+    <div class="bag-head">
+      <h2 id="bagTitle" data-i18n="bagTitle">Your bag</h2>
+      <button class="bag-close" id="bagClose" type="button" data-i18n-aria="close" aria-label="Close bag">
+        <img src="./assets/icons/close.svg" alt="" width="20" height="20">
+      </button>
+    </div>
+    <div class="bag-items" id="bagItems" aria-live="polite"></div>
+    <div class="bag-foot">
+      <div class="bag-total"><span data-i18n="subtotal">Subtotal</span><strong id="bagTotal">€0.00</strong></div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn" type="button" data-i18n="checkout">Checkout</button>
+      <p class="bag-note" data-i18n="bagNote">Demo store — checkout is not connected to a payment provider.</p>
+    </div>
+  </aside>
+
+  <!-- ===================== User account drawer ===================== -->
+  <div class="bag-overlay" id="userOverlay" hidden></div>
+  <aside class="bag-drawer user-drawer" id="userDrawer" role="dialog" aria-modal="true" aria-labelledby="userTitle" hidden>
+    <div class="bag-head">
+      <h2 id="userTitle" data-i18n="userTitle">My account</h2>
+      <button class="bag-close" id="userClose" type="button" data-i18n-aria="close" aria-label="Close account panel">
+        <img src="./assets/icons/close.svg" alt="" width="20" height="20">
+      </button>
+    </div>
+    <div class="user-body" id="userBody"></div>
+  </aside>
+
+  <!-- ===================== Mobile bag bar ===================== -->
+  <div class="mobile-bag-bar" id="mobileBagBar" hidden>
+    <button class="mbb-info" id="mbbOpen" type="button" aria-label="Open shopping bag">
+      <img src="./assets/icons/bag.svg" alt="" width="24" height="24">
+      <span><strong id="mbbCount">0</strong> <span id="mbbTotal">€0.00</span></span>
+    </button>
+    <button class="btn btn-primary" id="mbbCheckout" type="button" data-i18n="checkout">Checkout</button>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="sr-only" id="liveRegion" aria-live="polite"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Shop Darlie Botanical Fresh toothpaste by need: fresh breath, whitening, gum care, sensitive relief and overnight repair.">
+  <title>Shop by need — Darlie Botanical Fresh</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&family=Noto+Sans:wght@400;500;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body data-page="shop">
+  <a class="skip-link" href="#main" data-i18n="skipToContent">Skip to main content</a>
+
+  <!-- ===================== Header ===================== -->
+  <header class="site-header" id="siteHeader">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Darlie Botanical Fresh home">
+        <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+        <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation" data-i18n-aria="mainNavLabel">
+        <a href="index.html#products" data-i18n="navProducts">Products</a>
+        <a href="shop.html" aria-current="page" data-i18n="navShop">Shop by need</a>
+        <a href="index.html#bundles" data-i18n="navOffers">Offers &amp; bundles</a>
+      </nav>
+      <div class="header-actions">
+        <form class="search-form" id="searchForm" role="search" data-i18n-aria="searchAria">
+          <img src="./assets/icons/search.svg" alt="" width="17" height="17">
+          <input type="search" name="q" data-i18n-placeholder="searchPlaceholder" placeholder="Search products…" aria-label="Search products">
+        </form>
+        <button class="lang-btn" id="langToggle" type="button" data-i18n-aria="langAria" aria-label="Switch language">
+          <img src="./assets/icons/globe.svg" alt="" width="18" height="18"><span id="langLabel">EN</span>
+        </button>
+        <button class="bag-btn" id="bagOpen" type="button" data-i18n-aria="bagAria" aria-label="Open shopping bag">
+          <img src="./assets/icons/bag.svg" alt="" width="22" height="22">
+          <span class="bag-badge" id="bagBadge" hidden>0</span>
+        </button>
+        <button class="bag-btn user-btn" id="userOpen" type="button" data-i18n-aria="userAria" aria-label="Open account panel">
+          <img src="./assets/icons/user.svg" alt="" width="22" height="22">
+          <span class="user-avatar" id="userAvatar" hidden></span>
+        </button>
+        <button class="menu-btn" id="menuToggle" type="button" data-i18n-aria="menuAria" aria-label="Open navigation menu" aria-expanded="false" aria-controls="mobileMenu">
+          <img src="./assets/icons/menu.svg" alt="" width="24" height="24">
+        </button>
+      </div>
+    </div>
+    <div class="mobile-menu" id="mobileMenu" hidden>
+      <nav aria-label="Mobile navigation" data-i18n-aria="mobileMenuLabel">
+        <a href="index.html#products" data-i18n="navProducts">Products</a>
+        <a href="shop.html" data-i18n="navShop">Shop by need</a>
+        <a href="index.html#bundles" data-i18n="navOffers">Offers &amp; bundles</a>
+      </nav>
+      <form class="search-form" id="searchFormMobile" role="search" data-i18n-aria="searchAria">
+        <img src="./assets/icons/search.svg" alt="" width="17" height="17">
+        <input type="search" name="q" data-i18n-placeholder="searchPlaceholder" placeholder="Search products…" aria-label="Search products">
+      </form>
+      <button class="lang-btn" id="langToggleMobile" type="button" data-i18n-aria="langAria" aria-label="Switch language">
+        <img src="./assets/icons/globe.svg" alt="" width="18" height="18"><span id="langLabelMobile">EN</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===================== Breadcrumb + title ===================== -->
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html" data-i18n="home">Home</a>
+          <span aria-hidden="true">/</span>
+          <span aria-current="page" data-i18n="breadcrumbShop">Shop by need</span>
+        </nav>
+        <h1 data-i18n="shopTitle">Shop by need</h1>
+        <p class="page-sub" data-i18n="shopSub">Filter by what your teeth and gums need, sort by price or rating, and compare up to three products.</p>
+      </div>
+    </section>
+
+    <!-- ===================== Filters + grid ===================== -->
+    <section class="section shop-section" aria-labelledby="shopTitle">
+      <div class="container">
+        <div class="shop-toolbar">
+          <div class="chip-row" id="shopChips" role="group" aria-label="Filter by need"></div>
+          <div class="shop-toolbar-right">
+            <label class="sort-label" for="sortSelect" data-i18n="sortBy">Sort by</label>
+            <select id="sortSelect" data-i18n-aria="sortAria" aria-label="Sort products">
+              <option value="featured" data-i18n="sortFeatured">Featured</option>
+              <option value="price-asc" data-i18n="sortPriceAsc">Price: low to high</option>
+              <option value="price-desc" data-i18n="sortPriceDesc">Price: high to low</option>
+              <option value="rating" data-i18n="sortRating">Top rated</option>
+            </select>
+            <button class="btn btn-text" id="resetFilters" type="button" data-i18n="reset">Reset</button>
+          </div>
+        </div>
+
+        <div class="active-filters" id="activeFilters" hidden></div>
+        <p class="result-count" id="resultCount" aria-live="polite"></p>
+
+        <div class="product-grid" id="shopGrid"></div>
+
+        <div class="load-more-wrap">
+          <button class="btn btn-secondary btn-lg" id="loadMore" type="button" data-i18n="loadMore">Load more</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===================== Compare bar ===================== -->
+    <div class="compare-bar" id="compareBar" hidden>
+      <div class="compare-selected" id="compareSelected"></div>
+      <div class="compare-actions">
+        <button class="btn btn-primary btn-sm" id="compareBtn" type="button" data-i18n="compareNow">Compare</button>
+        <button class="btn btn-text btn-sm" id="compareClear" type="button" data-i18n="compareClear">Clear</button>
+      </div>
+    </div>
+
+    <!-- ===================== Suitability ===================== -->
+    <section class="section section-mint" aria-labelledby="suitTitle">
+      <div class="container">
+        <div class="section-head">
+          <h2 id="suitTitle" data-i18n="suitabilityTitle">Which need fits you?</h2>
+        </div>
+        <div class="suitability-grid" id="suitabilityGrid"></div>
+      </div>
+    </section>
+
+    <!-- ===================== Bundles ===================== -->
+    <section class="section" aria-labelledby="bundleTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="bundleTitle" data-i18n="bundleTitle">Offers &amp; bundles</h2>
+            <p class="section-sub" data-i18n="bundleSub">Stock up and save with curated sets for the whole family.</p>
+          </div>
+        </div>
+        <div class="bundle-grid" id="shopBundleGrid"></div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===================== Footer ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+          <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+        </a>
+        <p data-i18n="footerNote">Student course project — demo store, no real payment.</p>
+        <form class="newsletter" id="newsletterForm" novalidate>
+          <input type="email" name="email" data-i18n-placeholder="footerNewsletterPh" placeholder="Your email address" aria-label="Email address" required>
+          <button class="btn btn-primary" type="submit" data-i18n="footerSubscribe">Subscribe</button>
+        </form>
+      </div>
+      <nav aria-label="Products">
+        <h3 data-i18n="footerProducts">Products</h3>
+        <ul>
+          <li><a href="product.html?id=fresh-mint">Botanical Fresh Mint</a></li>
+          <li><a href="product.html?id=overnight-repair">Overnight Repair</a></li>
+          <li><a href="product.html?id=sea-salt-whitening">Sea Salt Whitening</a></li>
+          <li><a href="product.html?id=sensitive-gum">Sensitive Gum Care</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Shop by need">
+        <h3 data-i18n="footerNeeds">Shop by need</h3>
+        <ul>
+          <li><a href="shop.html?need=fresh-breath">Fresh breath</a></li>
+          <li><a href="shop.html?need=whitening">Whitening</a></li>
+          <li><a href="shop.html?need=gum-care">Gum care</a></li>
+          <li><a href="shop.html?need=sensitive-relief">Sensitive relief</a></li>
+          <li><a href="shop.html?need=overnight-repair">Overnight repair</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Offers and support">
+        <h3 data-i18n="footerOffers">Offers &amp; support</h3>
+        <ul>
+          <li><a href="index.html#bundles" data-i18n="bundleTitle">Offers &amp; bundles</a></li>
+          <li><a href="shop.html" data-i18n="navShop">Shop by need</a></li>
+          <li><a href="index.html#main" data-i18n="freeDelivery">Free delivery over €25</a></li>
+          <li><a href="index.html#main" data-i18n="easyReturns">30-day returns on unopened items</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span data-i18n="footerRights">© 2026 Darlie Botanical Fresh. Educational project.</span>
+      <span>Darlie Botanical Fresh · VSCode static site · GitHub Pages ready</span>
+    </div>
+  </footer>
+
+  <!-- ===================== Bag drawer ===================== -->
+  <div class="bag-overlay" id="bagOverlay" hidden></div>
+  <aside class="bag-drawer" id="bagDrawer" role="dialog" aria-modal="true" aria-labelledby="bagTitle" hidden>
+    <div class="bag-head">
+      <h2 id="bagTitle" data-i18n="bagTitle">Your bag</h2>
+      <button class="bag-close" id="bagClose" type="button" data-i18n-aria="close" aria-label="Close bag">
+        <img src="./assets/icons/close.svg" alt="" width="20" height="20">
+      </button>
+    </div>
+    <div class="bag-items" id="bagItems" aria-live="polite"></div>
+    <div class="bag-foot">
+      <div class="bag-total"><span data-i18n="subtotal">Subtotal</span><strong id="bagTotal">€0.00</strong></div>
+      <button class="btn btn-primary btn-block" id="checkoutBtn" type="button" data-i18n="checkout">Checkout</button>
+      <p class="bag-note" data-i18n="bagNote">Demo store — checkout is not connected to a payment provider.</p>
+    </div>
+  </aside>
+
+  <!-- ===================== User account drawer ===================== -->
+  <div class="bag-overlay" id="userOverlay" hidden></div>
+  <aside class="bag-drawer user-drawer" id="userDrawer" role="dialog" aria-modal="true" aria-labelledby="userTitle" hidden>
+    <div class="bag-head">
+      <h2 id="userTitle" data-i18n="userTitle">My account</h2>
+      <button class="bag-close" id="userClose" type="button" data-i18n-aria="close" aria-label="Close account panel">
+        <img src="./assets/icons/close.svg" alt="" width="20" height="20">
+      </button>
+    </div>
+    <div class="user-body" id="userBody"></div>
+  </aside>
+
+  <!-- ===================== Mobile bag bar ===================== -->
+  <div class="mobile-bag-bar" id="mobileBagBar" hidden>
+    <button class="mbb-info" id="mbbOpen" type="button" aria-label="Open shopping bag">
+      <img src="./assets/icons/bag.svg" alt="" width="24" height="24">
+      <span><strong id="mbbCount">0</strong> <span id="mbbTotal">€0.00</span></span>
+    </button>
+    <button class="btn btn-primary" id="mbbCheckout" type="button" data-i18n="checkout">Checkout</button>
+  </div>
+
+  <!-- ===================== Compare modal ===================== -->
+  <div class="modal-overlay" id="compareModal" hidden>
+    <div class="modal" role="dialog" aria-modal="true" aria-labelledby="compareTitle">
+      <div class="modal-head">
+        <h2 id="compareTitle" data-i18n="compareTitle">Compare products</h2>
+        <button class="bag-close" id="compareClose" type="button" data-i18n-aria="close" aria-label="Close comparison">
+          <img src="./assets/icons/close.svg" alt="" width="20" height="20">
+        </button>
+      </div>
+      <div class="modal-body" id="compareBody"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+  <div class="sr-only" id="liveRegion" aria-live="polite"></div>
+
+  <script src="./js/data.js"></script>
+  <script src="./js/main.js"></script>
+</body>
+</html>
