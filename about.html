@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About the static Darlie Botanical Fresh student project: brand story, design values, scope, no-JavaScript and accessibility choices.">
+  <title>About — Darlie Botanical Fresh</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Darlie Botanical Fresh home">
+        <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+        <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="care-guide.html">Care Guide</a>
+        <a href="about.html" aria-current="page">About</a>
+      </nav>
+      <span class="header-tag">Educational project</span>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span>
+          <span aria-current="page">About</span>
+        </nav>
+        <h1>About this project</h1>
+        <p class="page-sub">A static, accessible brand showcase and oral-care education site built for a web-design course assignment. It deliberately uses no JavaScript, no forms and no online-store functionality.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="storyTitle">
+      <div class="container story-grid">
+        <div class="story-media">
+          <img src="./assets/images/hero-botanical.svg" alt="Botanical mint toothpaste tube surrounded by fresh green leaves" width="720" height="540">
+        </div>
+        <div>
+          <p class="eyebrow">Brand story</p>
+          <h2 id="storyTitle">Garden-fresh care, explained clearly</h2>
+          <p>Darlie Botanical Fresh is a fictional concept created for this assignment. The visual direction pairs botanical green and mint tones with calm, readable typography, reflecting the idea of gentle daily oral care inspired by fresh mint and sea-salt minerals.</p>
+          <p>Rather than a shopping site, this project presents four product profiles with static ingredients, efficacy, usage, sample reviews and FAQ, plus an oral-care guide covering brushing technique, fluoride, sensitivity, whitening myths and daily habits.</p>
+          <p>All prices, ratings and reviews are sample data. The site does not process orders, payments, accounts, subscriptions or search queries.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-mint" aria-labelledby="valuesTitle">
+      <div class="container">
+        <h2 class="section-title" id="valuesTitle">Design values</h2>
+        <div class="value-grid" style="margin-top:20px">
+          <div class="value-card"><img src="./assets/icons/leaf.svg" alt="" width="30" height="30"><h3>Botanical inspiration</h3><p>Green and mint palettes, leaf motifs and calm imagery keep the brand feeling fresh and gentle.</p></div>
+          <div class="value-card"><img src="./assets/icons/shield.svg" alt="" width="30" height="30"><h3>Gentle daily care</h3><p>Content emphasizes low-abrasion routines, correct brushing and realistic expectations.</p></div>
+          <div class="value-card"><img src="./assets/icons/sparkle.svg" alt="" width="30" height="30"><h3>Education first</h3><p>Every product profile is paired with practical knowledge so the site is informative without selling.</p></div>
+          <div class="value-card"><img src="./assets/icons/check.svg" alt="" width="30" height="30"><h3>Accessible by design</h3><p>Semantic HTML, keyboard-friendly controls, visible focus and automated axe-core testing.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="scopeTitle">
+      <div class="container">
+        <h2 class="section-title" id="scopeTitle">Scope and technical choices</h2>
+        <div class="scope-grid" style="margin-top:20px">
+          <div class="scope-card">
+            <h3>What the site includes</h3>
+            <ul>
+              <li><img src="./assets/icons/check.svg" alt="" width="18" height="18"><span>Eight static HTML pages: home, products, four product details, care guide and about.</span></li>
+              <li><img src="./assets/icons/check.svg" alt="" width="18" height="18"><span>One shared external stylesheet: <code>css/styles.css</code>.</span></li>
+              <li><img src="./assets/icons/check.svg" alt="" width="18" height="18"><span>Static product profiles, sample reviews, FAQ and oral-care education.</span></li>
+              <li><img src="./assets/icons/check.svg" alt="" width="18" height="18"><span>Native <code>&lt;details&gt;</code> FAQ, anchor navigation and pure-CSS responsive nav.</span></li>
+              <li><img src="./assets/icons/check.svg" alt="" width="18" height="18"><span>Automated accessibility testing with axe-core plus manual WCAG checks.</span></li>
+            </ul>
+          </div>
+          <div class="scope-card">
+            <h3>What it deliberately does not include</h3>
+            <ul>
+              <li class="no"><img src="./assets/icons/close.svg" alt="" width="18" height="18"><span>No JavaScript: no <code>&lt;script&gt;</code> tags, no external JS files and no dynamic rendering.</span></li>
+              <li class="no"><img src="./assets/icons/close.svg" alt="" width="18" height="18"><span>No forms: no search, newsletter, login, registration or contact inputs.</span></li>
+              <li class="no"><img src="./assets/icons/close.svg" alt="" width="18" height="18"><span>No online store: no cart, checkout, payment, add-to-bag, favourites, compare, filter or sort.</span></li>
+              <li class="no"><img src="./assets/icons/close.svg" alt="" width="18" height="18"><span>No menu toggle button; small-screen navigation scrolls or wraps with CSS only.</span></li>
+              <li class="no"><img src="./assets/icons/close.svg" alt="" width="18" height="18"><span>No language switcher or account panel.</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout callout-green" style="margin-top:24px"><img src="./assets/icons/shield.svg" alt="" width="22" height="22"><p><strong>Accessibility statement:</strong> the site targets WCAG 2.1 Level AA. Automated results, per-page issues, fixes and re-test results are documented in <a href="./ACCESSIBILITY_REPORT.md">ACCESSIBILITY_REPORT.md</a>.</p></div>
+        <div class="callout callout-amber" style="margin-top:14px"><img src="./assets/icons/leaf.svg" alt="" width="22" height="22"><p><strong>Price note:</strong> reference prices appear only as clearly labelled sample specification data on product detail pages and the product overview table. They carry no purchase action and are documented in the accessibility report.</p></div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+          <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+        </a>
+        <p>Darlie Botanical Fresh is a fictional student course project. This site is a static brand and oral-care education showcase — it does not sell products and has no checkout.</p>
+        <div class="footer-badges">
+          <span>No JavaScript</span><span>No forms</span><span>No online store</span>
+        </div>
+      </div>
+      <nav aria-label="Products">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="product-fresh-mint.html">Botanical Fresh Mint</a></li>
+          <li><a href="product-overnight-repair.html">Overnight Repair</a></li>
+          <li><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></li>
+          <li><a href="product-sensitive-gum.html">Sensitive Gum Care</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Care guide">
+        <h3>Care guide</h3>
+        <ul>
+          <li><a href="care-guide.html#fresh-breath">Fresh breath</a></li>
+          <li><a href="care-guide.html#whitening">Whitening</a></li>
+          <li><a href="care-guide.html#gum-care">Gum care</a></li>
+          <li><a href="care-guide.html#sensitive-relief">Sensitive relief</a></li>
+          <li><a href="care-guide.html#overnight-repair">Overnight repair</a></li>
+          <li><a href="care-guide.html#knowledge">Brushing basics</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Project">
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About this project</a></li>
+          <li><a href="./ACCESSIBILITY_REPORT.md">Accessibility report (Markdown)</a></li>
+          <li><a href="#main">Back to top</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Darlie Botanical Fresh · Educational project</span>
+      <span>Static HTML + CSS · GitHub Pages ready</span>
+    </div>
+  </footer>
+</body>
+</html>
