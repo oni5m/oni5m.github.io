@@ -1,0 +1,2304 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="About the static Darlie Botanical Fresh student project: brand story, design values, scope, no-JavaScript and accessibility choices.">
+  <title>About — Darlie Botanical Fresh</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Darlie Botanical Fresh home">
+        <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+        <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="care-guide.html">Care Guide</a>
+        <a href="about.html" aria-current="page">About</a>
+      </nav>
+      <span class="header-tag">Educational project</span>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span>
+          <span aria-current="page">About</span>
+        </nav>
+        <h1>About this project</h1>
+        <p class="page-sub">A static, accessible brand showcase and oral-care education site built for a web-design course assignment. It deliberately uses no JavaScript, no forms and no online-store functionality.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="storyTitle">
+      <div class="container story-grid">
+        <div class="story-media">
+          <img src="./assets/images/hero-botanical.svg" alt="Botanical mint toothpaste tube surrounded by fresh green leaves" width="720" height="540">
+        </div>
+        <div>
+          <p class="eyebrow">Brand story</p>
+          <h2 id="storyTitle">Garden-fresh care, explained clearly</h2>
+          <p>Darlie Botanical Fresh is a fictional concept created for this assignment. The visual direction pairs botanical green and mint tones with calm, readable typography, reflecting the idea of gentle daily oral care inspired by fresh mint and sea-salt minerals.</p>
+          <p>Rather than a shopping site, this project presents four product profiles with static ingredients, efficacy, usage, sample reviews and FAQ, plus an oral-care guide covering brushing technique, fluoride, sensitivity, whitening myths and daily habits.</p>
+          <p>All prices, ratings and reviews are sample data. The site does not process orders, payments, accounts, subscriptions or search queries.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-mint" aria-labelledby="valuesTitle">
+      <div class="container">
+        <h2 class="section-title" id="valuesTitle">Design values</h2>
+        <div class="value-grid" style="margin-top:20px">
+          <div class="value-card"><img src="./assets/icons/leaf.svg" alt="" width="30" height="30"><h3>Botanical inspiration</h3><p>Green and mint palettes, leaf motifs and calm imagery keep the brand feeling fresh and gentle.</p></div>
+          <div class="value-card"><img src="./assets/icons/shield.svg" alt="" width="30" height="30"><h3>Gentle daily care</h3><p>Content emphasizes low-abrasion routines, correct brushing and realistic expectations.</p></div>
+          <div class="value-card"><img src="./assets/icons/sparkle.svg" alt="" width="30" height="30"><h3>Education first</h3><p>Every product profile is paired with practical knowledge so the site is informative without selling.</p></div>
+          <div class="value-card"><img src="./assets/icons/check.svg" alt="" width="30" height="30"><h3>Accessible by design</h3><p>Semantic HTML, keyboard-friendly controls, visible focus and automated axe-core testing.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="scopeTitle">
+      <div class="container">
+        <h2 class="section-title" id="scopeTitle">Scope and technical choices</h2>
+        <div class="scope-grid" style="margin-top:20px">
+          <div class="scope-card">
+            <h3>What the site includes</h3>
+            <ul>
+              <li><img src="./assets/icons/check.svg" alt="" width="18" height="18"><span>Eight static HTML pages: home, products, four product details, care guide and about.</span></li>
+              <li><img src="./assets/icons/check.svg" alt="" width="18" height="18"><span>One shared external stylesheet: <code>css/styles.css</code>.</span></li>
+              <li><img src="./assets/icons/check.svg" alt="" width="18" height="18"><span>Static product profiles, sample reviews, FAQ and oral-care education.</span></li>
+              <li><img src="./assets/icons/check.svg" alt="" width="18" height="18"><span>Native <code>&lt;details&gt;</code> FAQ, anchor navigation and pure-CSS responsive nav.</span></li>
+              <li><img src="./assets/icons/check.svg" alt="" width="18" height="18"><span>Automated accessibility testing with axe-core plus manual WCAG checks.</span></li>
+            </ul>
+          </div>
+          <div class="scope-card">
+            <h3>What it deliberately does not include</h3>
+            <ul>
+              <li class="no"><img src="./assets/icons/close.svg" alt="" width="18" height="18"><span>No JavaScript: no <code>&lt;script&gt;</code> tags, no external JS files and no dynamic rendering.</span></li>
+              <li class="no"><img src="./assets/icons/close.svg" alt="" width="18" height="18"><span>No forms: no search, newsletter, login, registration or contact inputs.</span></li>
+              <li class="no"><img src="./assets/icons/close.svg" alt="" width="18" height="18"><span>No online store: no cart, checkout, payment, add-to-bag, favourites, compare, filter or sort.</span></li>
+              <li class="no"><img src="./assets/icons/close.svg" alt="" width="18" height="18"><span>No menu toggle button; small-screen navigation scrolls or wraps with CSS only.</span></li>
+              <li class="no"><img src="./assets/icons/close.svg" alt="" width="18" height="18"><span>No language switcher or account panel.</span></li>
+            </ul>
+          </div>
+        </div>
+        <div class="callout callout-green" style="margin-top:24px"><img src="./assets/icons/shield.svg" alt="" width="22" height="22"><p><strong>Accessibility statement:</strong> the site targets WCAG 2.1 Level AA. Automated results, per-page issues, fixes and re-test results are documented in <a href="./ACCESSIBILITY_REPORT.md">ACCESSIBILITY_REPORT.md</a>.</p></div>
+        <div class="callout callout-amber" style="margin-top:14px"><img src="./assets/icons/leaf.svg" alt="" width="22" height="22"><p><strong>Price note:</strong> reference prices appear only as clearly labelled sample specification data on product detail pages and the product overview table. They carry no purchase action and are documented in the accessibility report.</p></div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+          <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+        </a>
+        <p>Darlie Botanical Fresh is a fictional student course project. This site is a static brand and oral-care education showcase — it does not sell products and has no checkout.</p>
+        <div class="footer-badges">
+          <span>No JavaScript</span><span>No forms</span><span>No online store</span>
+        </div>
+      </div>
+      <nav aria-label="Products">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="product-fresh-mint.html">Botanical Fresh Mint</a></li>
+          <li><a href="product-overnight-repair.html">Overnight Repair</a></li>
+          <li><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></li>
+          <li><a href="product-sensitive-gum.html">Sensitive Gum Care</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Care guide">
+        <h3>Care guide</h3>
+        <ul>
+          <li><a href="care-guide.html#fresh-breath">Fresh breath</a></li>
+          <li><a href="care-guide.html#whitening">Whitening</a></li>
+          <li><a href="care-guide.html#gum-care">Gum care</a></li>
+          <li><a href="care-guide.html#sensitive-relief">Sensitive relief</a></li>
+          <li><a href="care-guide.html#overnight-repair">Overnight repair</a></li>
+          <li><a href="care-guide.html#knowledge">Brushing basics</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Project">
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About this project</a></li>
+          <li><a href="./ACCESSIBILITY_REPORT.md">Accessibility report (Markdown)</a></li>
+          <li><a href="#main">Back to top</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Darlie Botanical Fresh · Educational project</span>
+      <span>Static HTML + CSS · GitHub Pages ready</span>
+    </div>
+  </footer>
+</body>
+</html>
+
+# Accessibility Test Report — Darlie Botanical Fresh Static Site
+
+**Project:** Darlie Botanical Fresh — static brand showcase & oral-care guide (student course project)
+**Test date:** 2026-12-13
+**Target standard:** WCAG 2.1 Level AA (automated rules) + manual WCAG 2.1 checks
+**Final result:** **0 automated violations across all 8 pages** (axe-core 4.10.2, default rule set). All manual checks below pass.
+
+> 中文摘要：本站已重构为纯 HTML + CSS 静态站（无 JavaScript、无表单、无网店交易功能、无汉堡菜单键，CSS 独立文件）。使用 axe-core 对全部 8 个页面完成自动化无障碍检测，首轮发现 10 条规则问题（18 个节点），全部修复后复检为 0；并完成键盘、焦点、语义化、对比度、移动端等人工检查。
+
+---
+
+## 1. Test environment and tools
+
+| Item | Version / detail |
+|---|---|
+| Operating environment | Linux (cloud VM), Chromium launched via Playwright |
+| Browser | Chromium 146.0.7680.31 (`/usr/local/bin/chromium`) |
+| Automation | Python Playwright 1.64.1 (sync API) |
+| Accessibility engine | axe-core 4.10.2 (injected into each page with `page.add_script_tag`) |
+| Runtime | Node.js v22.23.4 / npx 10.9.9 (available; axe injected locally, no build step) |
+| Viewports | Desktop 1280 × 900 (full-page screenshot) and mobile 390 × 844 (touch emulation) |
+| Pages tested | 8 HTML pages (see §2) |
+| Method | `file://` protocol (double-click open equivalent), no server required |
+
+axe-core was loaded from a local copy of `axe.min.js` during testing only; **no JavaScript file is shipped with the site**.
+
+## 2. Scope — pages tested
+
+| # | Page | Purpose |
+|---|---|---|
+| 1 | `index.html` | Home: hero, brand story, care needs, featured products, routines, knowledge teaser, video placeholder, values |
+| 2 | `products.html` | Product overview: 4 profile cards, at-a-glance reference table, choosing FAQ |
+| 3 | `product-fresh-mint.html` | Product detail — Botanical Fresh Mint |
+| 4 | `product-overnight-repair.html` | Product detail — Overnight Repair |
+| 5 | `product-sea-salt-whitening.html` | Product detail — Sea Salt Whitening |
+| 6 | `product-sensitive-gum.html` | Product detail — Sensitive Gum Care |
+| 7 | `care-guide.html` | Oral-care guide: 5 care needs, 6 knowledge articles, general FAQ |
+| 8 | `about.html` | Brand story, design values, scope, accessibility statement, price note |
+
+All pages share `css/styles.css` and the same header/footer.
+
+## 3. Test method
+
+1. **Automated scan:** For every page, Chromium opened the local file, axe-core 4.10.2 was injected, and `axe.run(document, { resultTypes: ['violations'] })` was executed. Violations were recorded with rule id, impact, help text and offending nodes.
+2. **Structural DOM checks (Playwright):** `html lang`, unique `<h1>`, counts of `<script>/<form>/<input>/<button>/<select>`, images without `alt`, skip link, `main`/`header`/`footer`/`nav` landmarks, duplicate ids, empty links.
+3. **Keyboard interaction:** First `Tab` focuses the skip link; `Enter` activates it and moves to `#main`; native `<details>/<summary>` FAQ toggles with `Enter`.
+4. **Responsive checks:** At 390 px width, measured `documentElement.scrollWidth - clientWidth` (horizontal overflow) and counted menu toggle buttons; verified the navigation uses `overflow-x: auto` (pure CSS) instead of a hamburger.
+5. **Visual inspection:** Desktop full-page and mobile viewport screenshots were captured and reviewed for layout, image rendering and overlap.
+6. **Manual WCAG review:** Semantic structure, heading order, link text, focus visibility, reduced-motion, target size, colour contrast tokens and content meaning (see §6).
+
+## 4. Automated results — before and after fixes
+
+### 4.1 Initial scan (before fixes)
+
+| Page | Violating rules | Affected nodes |
+|---|---:|---:|
+| `index.html` | 1 | 1 |
+| `products.html` | 2 | 2 |
+| `product-fresh-mint.html` | 1 | 2 |
+| `product-overnight-repair.html` | 1 | 2 |
+| `product-sea-salt-whitening.html` | 1 | 2 |
+| `product-sensitive-gum.html` | 1 | 2 |
+| `care-guide.html` | 2 | 6 |
+| `about.html` | 1 | 1 |
+| **Total** | **10** | **18** |
+
+### 4.2 Final re-test (after fixes)
+
+| Page | Violations |
+|---|---:|
+| `index.html` | 0 |
+| `products.html` | 0 |
+| `product-fresh-mint.html` | 0 |
+| `product-overnight-repair.html` | 0 |
+| `product-sea-salt-whitening.html` | 0 |
+| `product-sensitive-gum.html` | 0 |
+| `care-guide.html` | 0 |
+| `about.html` | 0 |
+| **Total** | **0** |
+
+## 5. Issues found and fixes applied
+
+| # | Rule / impact | Page(s) | Root cause | Fix |
+|---|---|---|---|---|
+| 1 | `color-contrast` (serious) | index, products, all 4 product pages | `.tag-amber` white text on `#B97A1E` measured **3.58:1** (needs 4.5:1) | Darkened tag background to `#8F5E12` (≈5.6:1 with white) |
+| 2 | `color-contrast` (serious) | all 4 product pages | `.text-link` `#A85B60` on mint-soft `#EAF5F0` measured **4.34:1** | Changed link colour to `#7C4A4C` (≈7.1:1 on mint-soft) and hover to `#5F383A` |
+| 3 | `link-in-text-block` (serious) | products, about | Inline links inside callout paragraphs relied on colour alone (green on green, 1.45:1) with no underline | Added underline to inline content links: `main p a, main li a, main td a, main summary a, main .callout a { text-decoration: underline; text-underline-offset: 3px; }` |
+| 4 | `landmark-complementary-is-top-level` (moderate) | care-guide | Five `<aside class="need-rec">` elements were nested inside `<section aria-labelledby>` region landmarks | Removed `aria-labelledby` from the need sections and changed the recommendation card from `<aside>` to a plain `<div class="need-rec">` |
+| 5 | `landmark-unique` (moderate) | care-guide | Five asides shared the identical `aria-label="Recommended static product profile"` | Resolved by the same `<aside>` → `<div>` change; the card heading remains an `<h3>` |
+| 6 | Skip-link target focus (manual) | all pages | `#main` was not focusable, so activating the skip link did not move focus | Added `tabindex="-1"` to `<main id="main">` and `#main:focus { outline: none; }` |
+| 7 | Mobile gallery image box (visual) | product detail pages | The square ratio was applied to the `<img>` and produced a 360×720 box on narrow screens | Moved `aspect-ratio: 1/1` to `.gallery-main` and set the image to `width/height: 100%; object-fit: contain` (verified 362×362) |
+| 8 | Promotional badge in illustration (content compliance) | index routines | The bundled routine SVGs contained a baked-in red “SAVE” promo badge | Removed the badge group from the three bundle SVGs (original files preserved in the backup) |
+
+After the fixes, the full axe scan was re-run on all 8 pages and returned **0 violations**; the structural checks still reported `scripts=0` in source (the `scripts=1` seen during the browser run is the axe injection tag, not shipped code), `forms=0`, `inputs=0`, `buttons=0`, `imgsWithoutAlt=0`, `duplicateIds=[]`.
+
+## 6. Manual WCAG checklist
+
+| Criterion / check | Result | Evidence |
+|---|---|---|
+| `html lang="en"` | Pass | All 8 pages declare `lang="en"` (English course content). |
+| Unique, descriptive `<title>` | Pass | One unique title per page. |
+| Exactly one `<h1>` per page; logical heading order | Pass | Structural check: `h1Count = 1` on every page; axe `heading-order` passed; no skipped levels. |
+| Skip link to main content | Pass | `.skip-link` is the first focusable element; first `Tab` focuses it; `Enter` jumps to `#main` (`tabindex="-1"`). |
+| Semantic landmarks | Pass | `<header>`, `<nav aria-label>`, `<main>`, `<footer>` on every page; breadcrumb and footer navs are labelled; axe landmark rules passed. |
+| Images have text alternatives | Pass | 0 images without `alt`; decorative icons use `alt=""`; informative images have descriptive `alt`. |
+| Link purpose clear | Pass | Descriptive link text (“View product details”, “Read the care guide”); no “click here”. |
+| Colour contrast (text) | Pass | axe `color-contrast` = 0 after fixes; token colours chosen for ≥4.5:1 normal text and ≥3:1 large text/UI. |
+| Links distinguishable without colour | Pass | Inline links are underlined; nav links use background/weight change on hover and `aria-current="page"`. |
+| Visible keyboard focus | Pass | `:focus-visible { outline: 3px solid var(--red); outline-offset: 2px; }`; all interactive elements are real anchors or native `<summary>`. |
+| Keyboard operability | Pass | No JavaScript handlers; FAQ uses native `<details>/<summary>` (Enter/Space toggles, verified); all navigation is plain `<a href>`. |
+| No hamburger / menu button | Pass | 0 `<button>` elements and 0 `aria-controls` menu toggles; small-screen nav is a CSS horizontal scroll row (`overflow-x: auto`, hidden scrollbar) that wraps on very narrow widths. |
+| Mobile horizontal overflow | Pass | At 390 px, `scrollWidth - clientWidth = 0` on all tested pages; tables scroll inside `.table-wrap`. |
+| Target size | Pass | Nav links ≈38 px high, `.btn` ≥46–50 px, FAQ summary ≥56 px; above the 24 px WCAG 2.2 AA minimum. |
+| Reduced motion | Pass | `@media (prefers-reduced-motion: reduce)` disables smooth scroll, animations and transitions. |
+| No forms | Pass | 0 `<form>`, `<input>`, `<select>`, `<textarea>`; search/newsletter/login forms were removed. |
+| No JavaScript | Pass | 0 `<script>` tags and 0 `.js` references in source; `js/` directory removed from the live site (kept in backup). |
+| CSS in a single external file | Pass | Only `css/styles.css`; no inline `<style>` blocks; no `url()` references. |
+| No dead internal links / assets | Pass | Automated resolver checked every `href`/`src` (including fragments) against the filesystem; all resolve. |
+| Works from `file://` and GitHub Pages | Pass | All paths are relative (`./assets/...`, `./css/...`, `product-*.html`); no absolute `/home/...` or `file://` URLs; no build step. |
+
+## 7. Content and compliance decisions (per the latest course direction)
+
+The site follows the updated interpretation of requirement ② “do not make a pure purchase store”, while keeping the content rich and informative.
+
+### 7.1 Removed transaction / account / marketing closed loop
+
+Removed from the live site: shopping bag and drawer, add-to-bag / buy buttons, checkout and payment, login/register/account panel, favourites, product comparison, search, newsletter subscription, filter chips, sort dropdown, load-more, quantity and size selectors, sticky buy bar, mobile bag bar, toast/modal and the language switcher. The pages contain **no bag, checkout or purchase button and no cart count**.
+
+### 7.2 Retained and enriched content (static, no purchase action)
+
+- **Brand story & philosophy** (`about.html`, home teaser): fictional student concept, botanical/gentle/education-first values, scope and accessibility statement.
+- **Four detailed product profiles** (`products.html` + four `product-*.html` pages): product image, tag and sample rating, description, highlighted ingredients & efficacy, target users, step-by-step usage, reference sizes, 3 static sample reviews each, and 3 FAQ items each.
+- **Five care needs** (`care-guide.html`): fresh breath, whitening, gum care, sensitive relief, overnight repair — each with plain-language science, practical tips and a related static product profile.
+- **Oral-care knowledge:** correct brushing (Bass method, 2 minutes, twice daily), fluoride and enamel, sensitive-teeth care, whitening myths, brushing duration/pressure, flossing/interdental cleaning; plus 5 general FAQ items.
+- **Static routines** (reframed from the old bundle cards): morning/night/travel pairings as educational combinations, with no discount badges or buy actions.
+- **Static video placeholder** (no fake play button): a CSS placeholder explaining where to add a plain HTML5 `<video>` file without JavaScript.
+
+### 7.3 Price retention decision (documented trade-off)
+
+Reference prices are retained **only as clearly labelled static sample specification data** in the product detail spec tables and the `products.html` “Product at a glance” table. Each price block carries a note that prices are sample data for the course project and that the site does not sell products and has no checkout; there is **no button, cart or purchase action** attached. This follows the latest guidance that price may remain as static reference information. If the instructor prefers zero price information, the price rows/column can be deleted from `product-*.html` and `products.html` without affecting any link or layout.
+
+### 7.4 No-JavaScript implementation and file renames
+
+- The original `js/data.js` and `js/main.js` (which rendered `product.html?id=...` dynamically) were removed from the live site; all content is now static HTML.
+- The old JS-driven `shop.html` and `product.html` were **deleted** and replaced by semantic static pages:
+  - `products.html` — product overview (replaces `shop.html` as the catalog/overview page)
+  - `product-fresh-mint.html`, `product-overnight-repair.html`, `product-sea-salt-whitening.html`, `product-sensitive-gum.html` — one static detail page per product (replaces `product.html?id=...`)
+  - `care-guide.html` — oral-care guide (new)
+  - `about.html` — brand/project/accessibility page (new)
+- Header, footer, breadcrumbs and in-page anchors were updated to the new files; an automated link check confirmed no dead links or stale `shop.html` / `product.html?` references.
+- The original e-commerce version is preserved untouched at:
+  `darlie-botanical-fresh-site_backup_ecommerce/` (40 files, including `js/data.js`, `js/main.js`, original `index.html`, `product.html`, `shop.html`).
+
+### 7.5 No hamburger menu
+
+There is no menu toggle button. On desktop the navigation is a normal horizontal row; below 860 px it becomes a full-width horizontally scrollable row (`overflow-x: auto`, hidden scrollbar) and the header wraps, using only CSS — no JavaScript.
+
+## 8. How to reproduce the test
+
+Open the site directly (`index.html` double-click) or serve it:
+
+```bash
+cd darlie-botanical-fresh-site
+python3 -m http.server 8000
+# then open http://localhost:8000/index.html
+```
+
+Automated axe-core scan with Playwright (Python):
+
+```python
+from playwright.sync_api import sync_playwright
+import os
+SITE = "/path/to/darlie-botanical-fresh-site"
+PAGES = ["index.html", "products.html", "product-fresh-mint.html",
+         "product-overnight-repair.html", "product-sea-salt-whitening.html",
+         "product-sensitive-gum.html", "care-guide.html", "about.html"]
+with sync_playwright() as p:
+    b = p.chromium.launch(executable_path="/usr/local/bin/chromium",
+                          args=["--no-sandbox"])
+    for name in PAGES:
+        pg = b.new_page(viewport={"width": 1280, "height": 900})
+        pg.goto("file://" + os.path.join(SITE, name), wait_until="domcontentloaded")
+        pg.add_script_tag(path="axe.min.js")  # axe-core 4.10.2
+        result = pg.evaluate("() => axe.run(document, { resultTypes: ['violations'] })")
+        print(name, len(result["violations"]))
+        pg.close()
+    b.close()
+```
+
+Equivalent CLI alternative: `npx @axe-core/cli <url>` after serving the folder.
+
+## 9. Limitations
+
+- axe-core automates many WCAG checks but not every criterion (e.g., screen-reader announcement quality, full focus-order semantics, content accuracy). The manual checklist in §6 covers the remaining structural/keyboard/visual items; no commercial screen reader (NVDA/VoiceOver/JAWS) was run.
+- The Google Fonts stylesheet is external; if offline, the site falls back to system sans-serif fonts with no loss of layout or accessibility.
+- Product names, prices, ratings and reviews are fictional sample content for the assignment; oral-care text is general education and does not replace professional dental advice.
+- Screenshots were captured for internal verification and are not shipped as deliverables.
+
+## 10. Final deliverable inventory
+
+```
+darlie-botanical-fresh-site/
+├── index.html
+├── products.html
+├── product-fresh-mint.html
+├── product-overnight-repair.html
+├── product-sea-salt-whitening.html
+├── product-sensitive-gum.html
+├── care-guide.html
+├── about.html
+├── ACCESSIBILITY_REPORT.md        # this report
+├── css/
+│   └── styles.css                 # single external stylesheet
+└── assets/
+    ├── icons/  (9 referenced SVG icons)
+    └── images/  (8 SVG illustrations)
+```
+
+Backup (not modified): `darlie-botanical-fresh-site_backup_ecommerce/` — original e-commerce version with `js/`, `index.html`, `product.html`, `shop.html` and all assets.
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Educational oral-care guide: fresh breath, whitening, gum care, sensitive relief, overnight repair, brushing method, fluoride and more.">
+  <title>Oral care guide — Darlie Botanical Fresh</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Darlie Botanical Fresh home">
+        <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+        <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html">Products</a>
+        <a href="care-guide.html" aria-current="page">Care Guide</a>
+        <a href="about.html">About</a>
+      </nav>
+      <span class="header-tag">Educational project</span>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Care guide</span>
+        </nav>
+        <h1>Oral care guide</h1>
+        <p class="page-sub">Plain-language guidance on five common care needs and the daily habits that support healthy teeth and gums. This guide is educational and does not replace advice from a dentist.</p>
+        <nav class="guide-toc" aria-label="Jump to a care need">
+        <a class="chip" href="#fresh-breath">Fresh breath</a>
+        <a class="chip" href="#whitening">Whitening</a>
+        <a class="chip" href="#gum-care">Gum care</a>
+        <a class="chip" href="#sensitive-relief">Sensitive relief</a>
+        <a class="chip" href="#overnight-repair">Overnight repair</a>
+          <a class="chip" href="#knowledge">Brushing basics</a>
+          <a class="chip" href="#guideFaq">General FAQ</a>
+        </nav>
+      </div>
+    </section>
+
+    <div class="container">
+    <section class="need-section" id="fresh-breath">
+      <div class="container need-grid">
+        <div class="need-body">
+          <h2 id="fresh-breathTitle"><img src="./assets/icons/leaf.svg" alt="" width="28" height="28"> Fresh breath</h2>
+          <p class="p-short">Cool botanical mint for long-lasting freshness after meals.</p>
+          <p>Bad breath often comes from food residue and bacteria on the tongue, gums and between teeth. A clean tongue, daily flossing and regular brushing help keep breath fresh.</p>
+          <ul class="need-tips">
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Brush twice daily for two minutes and clean the tongue gently.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Floss or use interdental brushes once a day.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Stay hydrated and limit tobacco and strong-smelling foods.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Persistent bad breath can signal gum disease or another issue — ask a dentist.</span></li>
+          </ul>
+        </div>
+        <div class="need-rec">
+          <h3>Related product profile</h3>
+          <div class="rec-product">
+            <img src="./assets/images/product-fresh-mint.svg" alt="Darlie Botanical Fresh Mint toothpaste tube with green botanical accents" width="64" height="64">
+            <div>
+              <strong><a href="product-fresh-mint.html">Botanical Fresh Mint</a></strong>
+              <span>Cool botanical mint for long-lasting fresh breath.</span>
+            </div>
+          </div>
+          <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-muted)">Static profile only — no purchase action.</p>
+        </div>
+      </div>
+    </section>
+    <section class="need-section" id="whitening">
+      <div class="container need-grid">
+        <div class="need-body">
+          <h2 id="whiteningTitle"><img src="./assets/icons/sparkle.svg" alt="" width="28" height="28"> Whitening</h2>
+          <p class="p-short">Gentle sea-salt mineral care that lifts surface stains.</p>
+          <p>Toothpaste can help remove surface stains from tea, coffee and berries, but it does not change the natural colour of enamel. Whitening is gradual and should be gentle.</p>
+          <ul class="need-tips">
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Choose a mild polishing toothpaste and avoid aggressive scrubbing.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Brush with a soft brush and rinse with water after staining drinks.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Expect gradual results over several weeks; avoid overuse.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>For deep or intrinsic discolouration, ask a dentist about professional options.</span></li>
+          </ul>
+        </div>
+        <div class="need-rec">
+          <h3>Related product profile</h3>
+          <div class="rec-product">
+            <img src="./assets/images/product-sea-salt-whitening.svg" alt="Darlie Sea Salt Whitening toothpaste tube with blue botanical accents" width="64" height="64">
+            <div>
+              <strong><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></strong>
+              <span>Gentle sea-salt mineral care that lifts surface stains.</span>
+            </div>
+          </div>
+          <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-muted)">Static profile only — no purchase action.</p>
+        </div>
+      </div>
+    </section>
+    <section class="need-section" id="gum-care">
+      <div class="container need-grid">
+        <div class="need-body">
+          <h2 id="gum-careTitle"><img src="./assets/icons/shield.svg" alt="" width="28" height="28"> Gum care</h2>
+          <p class="p-short">Soft foam and botanical extracts for everyday gum comfort.</p>
+          <p>Gum care starts with removing plaque along the gum line. Bleeding when brushing is often a sign of inflammation, not a reason to stop brushing.</p>
+          <ul class="need-tips">
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Brush gently twice daily with a soft-bristle brush.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Floss or clean between teeth every day.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Use a gum-care toothpaste as part of a consistent routine.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>If bleeding or swelling continues, schedule a dental visit.</span></li>
+          </ul>
+        </div>
+        <div class="need-rec">
+          <h3>Related product profile</h3>
+          <div class="rec-product">
+            <img src="./assets/images/product-sensitive-gum.svg" alt="Darlie Sensitive Gum Care toothpaste tube in soft rose packaging" width="64" height="64">
+            <div>
+              <strong><a href="product-sensitive-gum.html">Sensitive Gum Care</a></strong>
+              <span>Low-abrasion care for sensitive teeth and gums.</span>
+            </div>
+          </div>
+          <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-muted)">Static profile only — no purchase action.</p>
+        </div>
+      </div>
+    </section>
+    <section class="need-section" id="sensitive-relief">
+      <div class="container need-grid">
+        <div class="need-body">
+          <h2 id="sensitive-reliefTitle"><img src="./assets/icons/heart-small.svg" alt="" width="28" height="28"> Sensitive relief</h2>
+          <p class="p-short">Low-abrasion formula for teeth that react to cold or sweet.</p>
+          <p>Sensitivity can happen when enamel wears down or gums recede, exposing the dentin. Fluoride and low-abrasion care help, but persistent pain needs a dental check.</p>
+          <ul class="need-tips">
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Use a low-abrasion toothpaste twice daily for 2–4 weeks.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Brush with light pressure and a soft brush.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Avoid frequent acidic drinks and very hot or cold foods.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Do not ignore sharp or lasting pain — see a dentist.</span></li>
+          </ul>
+        </div>
+        <div class="need-rec">
+          <h3>Related product profile</h3>
+          <div class="rec-product">
+            <img src="./assets/images/product-sensitive-gum.svg" alt="Darlie Sensitive Gum Care toothpaste tube in soft rose packaging" width="64" height="64">
+            <div>
+              <strong><a href="product-sensitive-gum.html">Sensitive Gum Care</a></strong>
+              <span>Low-abrasion care for sensitive teeth and gums.</span>
+            </div>
+          </div>
+          <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-muted)">Static profile only — no purchase action.</p>
+        </div>
+      </div>
+    </section>
+    <section class="need-section" id="overnight-repair">
+      <div class="container need-grid">
+        <div class="need-body">
+          <h2 id="overnight-repairTitle"><img src="./assets/icons/clock.svg" alt="" width="28" height="28"> Overnight repair</h2>
+          <p class="p-short">Night-time botanical care that works while you sleep.</p>
+          <p>Saliva flow drops at night, so the last brush before bed matters. Fluoride left on the enamel after brushing supports overnight care.</p>
+          <ul class="need-tips">
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Brush before bed and avoid food or drink for about 30 minutes afterwards.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Use a gentle, low-mint formula if strong mint feels harsh at night.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Keep a consistent twice-daily routine and replace your brush every 3 months.</span></li>
+        <li><img src="./assets/icons/check.svg" alt="" width="19" height="19"><span>Pair night care with morning brushing for a complete routine.</span></li>
+          </ul>
+        </div>
+        <div class="need-rec">
+          <h3>Related product profile</h3>
+          <div class="rec-product">
+            <img src="./assets/images/product-overnight-repair.svg" alt="Darlie Overnight Repair toothpaste tube in calm blue packaging" width="64" height="64">
+            <div>
+              <strong><a href="product-overnight-repair.html">Overnight Repair</a></strong>
+              <span>Night-time botanical care that works while you sleep.</span>
+            </div>
+          </div>
+          <p style="margin:12px 0 0;font-size:13.5px;color:var(--ink-muted)">Static profile only — no purchase action.</p>
+        </div>
+      </div>
+    </section>
+    </div>
+
+    <section class="section section-mint" id="knowledge" aria-labelledby="knowledgeTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="knowledgeTitle">Brushing and daily habits</h2>
+            <p class="section-sub">Six practical topics for a consistent routine.</p>
+          </div>
+        </div>
+        <div class="article-grid">
+      <article class="article-card" id="brushing">
+        <h3><img src="./assets/icons/check.svg" alt="" width="22" height="22"> Correct brushing method</h3>
+        <p>Use the Bass technique: angle the brush at about 45° toward the gum line, make small gentle vibrations, and cover every surface of every tooth.</p>
+        <ul>
+          <li>Brush for about 2 minutes, twice a day.</li>
+          <li>Use a soft-bristle brush and pea-sized paste.</li>
+          <li>Clean the tongue gently for fresher breath.</li>
+        </ul>
+      </article>
+      <article class="article-card" id="fluoride">
+        <h3><img src="./assets/icons/shield.svg" alt="" width="22" height="22"> Fluoride and enamel</h3>
+        <p>Fluoride helps strengthen enamel and makes teeth more resistant to acid. It is a key reason many toothpastes include it.</p>
+        <ul>
+          <li>Spit after brushing; avoid heavy rinsing.</li>
+          <li>Children need age-appropriate amounts under supervision.</li>
+          <li>Check the tube label for fluoride guidance.</li>
+        </ul>
+      </article>
+      <article class="article-card" id="sensitivity">
+        <h3><img src="./assets/icons/heart-small.svg" alt="" width="22" height="22"> Caring for sensitive teeth</h3>
+        <p>Sensitivity often comes from worn enamel or receding gums. A low-abrasion toothpaste, soft brush and gentle pressure help.</p>
+        <ul>
+          <li>Avoid aggressive brushing and acidic drinks.</li>
+          <li>Use sensitivity care consistently for weeks.</li>
+          <li>Persistent pain should be checked by a dentist.</li>
+        </ul>
+      </article>
+      <article class="article-card" id="whitening-myths">
+        <h3><img src="./assets/icons/sparkle.svg" alt="" width="22" height="22"> Whitening myths</h3>
+        <p>Toothpaste whitening mainly removes surface stains; it does not bleach the natural tooth colour. Gentle use protects enamel.</p>
+        <ul>
+          <li>Scrubbing harder does not whiten faster.</li>
+          <li>Results are gradual and vary by diet.</li>
+          <li>Professional options exist for intrinsic colour.</li>
+        </ul>
+      </article>
+      <article class="article-card" id="duration">
+        <h3><img src="./assets/icons/clock.svg" alt="" width="22" height="22"> Brushing duration and pressure</h3>
+        <p>Two minutes is the recommended brushing time. Many people brush too briefly or too hard, which can wear enamel and irritate gums.</p>
+        <ul>
+          <li>Use a timer or a brush with a 2-minute reminder.</li>
+          <li>Let the brush do the work — light pressure.</li>
+          <li>Replace the brush every 3 months or after illness.</li>
+        </ul>
+      </article>
+      <article class="article-card" id="flossing">
+        <h3><img src="./assets/icons/leaf.svg" alt="" width="22" height="22"> Flossing and interdental care</h3>
+        <p>A toothbrush cannot reach between teeth. Daily flossing or interdental brushes remove plaque and food residue where bristles miss.</p>
+        <ul>
+          <li>Floss once a day, ideally before bed.</li>
+          <li>Use a gentle sawing motion along each tooth.</li>
+          <li>Mouthwash is optional and does not replace brushing.</li>
+        </ul>
+      </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="guideFaq" aria-labelledby="guideFaqTitle">
+      <div class="container">
+        <h2 class="section-title" id="guideFaqTitle">General oral-care FAQ</h2>
+        <div class="faq-list" style="margin-top:16px">
+      <details class="faq-item">
+        <summary>How long should I brush my teeth?</summary>
+        <div class="faq-body"><p>About two minutes, twice a day. Divide the mouth into four quadrants and spend roughly 30 seconds on each.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Should I rinse my mouth after brushing?</summary>
+        <div class="faq-body"><p>Spit out excess foam and avoid rinsing heavily immediately after brushing, so fluoride can remain on the enamel.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Is whitening toothpaste safe for daily use?</summary>
+        <div class="faq-body"><p>Mild polishing toothpastes are designed for daily use, but avoid aggressive brushing. If you feel sensitivity, switch to a sensitive-care variant.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>When should I see a dentist?</summary>
+        <div class="faq-body"><p>See a dentist for persistent tooth pain, bleeding or swollen gums, loose teeth, mouth sores that do not heal, or sensitivity that does not improve after several weeks.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Do I need mouthwash?</summary>
+        <div class="faq-body"><p>Mouthwash can be a helpful extra, but it does not replace brushing and flossing. Choose a fluoride mouthwash if recommended by your dentist.</p></div>
+      </details>
+        </div>
+        <div class="callout callout-amber" style="margin-top:24px"><img src="./assets/icons/shield.svg" alt="" width="22" height="22"><p>This page provides general education only. If you have persistent pain, bleeding gums or other concerns, please consult a qualified dentist.</p></div>
+        <div class="hero-actions" style="margin-top:24px">
+          <a class="btn btn-primary" href="products.html">Browse product profiles</a>
+          <a class="btn btn-secondary" href="about.html">About this project</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+          <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+        </a>
+        <p>Darlie Botanical Fresh is a fictional student course project. This site is a static brand and oral-care education showcase — it does not sell products and has no checkout.</p>
+        <div class="footer-badges">
+          <span>No JavaScript</span><span>No forms</span><span>No online store</span>
+        </div>
+      </div>
+      <nav aria-label="Products">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="product-fresh-mint.html">Botanical Fresh Mint</a></li>
+          <li><a href="product-overnight-repair.html">Overnight Repair</a></li>
+          <li><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></li>
+          <li><a href="product-sensitive-gum.html">Sensitive Gum Care</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Care guide">
+        <h3>Care guide</h3>
+        <ul>
+          <li><a href="care-guide.html#fresh-breath">Fresh breath</a></li>
+          <li><a href="care-guide.html#whitening">Whitening</a></li>
+          <li><a href="care-guide.html#gum-care">Gum care</a></li>
+          <li><a href="care-guide.html#sensitive-relief">Sensitive relief</a></li>
+          <li><a href="care-guide.html#overnight-repair">Overnight repair</a></li>
+          <li><a href="care-guide.html#knowledge">Brushing basics</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Project">
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About this project</a></li>
+          <li><a href="./ACCESSIBILITY_REPORT.md">Accessibility report (Markdown)</a></li>
+          <li><a href="#main">Back to top</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Darlie Botanical Fresh · Educational project</span>
+      <span>Static HTML + CSS · GitHub Pages ready</span>
+    </div>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Static Darlie Botanical Fresh brand and oral-care guide: four toothpaste profiles, care needs and brushing education. No JavaScript, no forms, no online store.">
+  <title>Darlie Botanical Fresh — Fresh breath from the botanical garden</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Darlie Botanical Fresh home">
+        <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+        <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Home</a>
+        <a href="products.html">Products</a>
+        <a href="care-guide.html">Care Guide</a>
+        <a href="about.html">About</a>
+      </nav>
+      <span class="header-tag">Educational project</span>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Botanical oral care · Student project</p>
+          <h1>Fresh breath, straight from the botanical garden.</h1>
+          <p class="hero-intro">A gentle botanical mint and sea-salt toothpaste concept, presented as a static brand and oral-care education site. Explore four product profiles, care needs and practical brushing guidance — no cart, no checkout, no forms.</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="products.html">Explore products</a>
+            <a class="btn btn-secondary btn-lg" href="care-guide.html">Read the care guide</a>
+          </div>
+          <ul class="hero-trust">
+            <li><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.8 average sample rating</span></li>
+            <li><img src="./assets/icons/leaf.svg" alt="" width="18" height="18"><span>Botanical mint &amp; sea-salt concepts</span></li>
+            <li><img src="./assets/icons/shield.svg" alt="" width="18" height="18"><span>Education-first oral care</span></li>
+          </ul>
+        </div>
+        <figure class="hero-media">
+          <img src="./assets/images/hero-botanical.svg" alt="Botanical mint toothpaste tube surrounded by fresh green leaves" width="720" height="600">
+          <figcaption>Botanical mint, grown for fresh breath — static brand illustration.</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- Brand story teaser -->
+    <section class="section" aria-labelledby="storyTeaserTitle">
+      <div class="container story-grid">
+        <div class="story-media">
+          <img src="./assets/images/product-sea-salt-whitening.svg" alt="Sea Salt Whitening toothpaste tube with blue botanical accents" width="720" height="540">
+        </div>
+        <div>
+          <p class="eyebrow">Our concept</p>
+          <h2 id="storyTeaserTitle">A gentle botanical routine for everyday oral care</h2>
+          <p>Darlie Botanical Fresh is a fictional student concept inspired by garden-fresh mint, sea-salt minerals and calm, low-abrasion daily care. This site explains the product range and the oral-care knowledge behind it in plain language.</p>
+          <p>The goal is not to sell anything: every product is a static profile with ingredients, efficacy, usage guidance, sample reviews and FAQ, while the care guide covers brushing, fluoride, sensitivity and whitening myths.</p>
+          <a class="btn btn-green" href="about.html">Read the brand story</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Care needs -->
+    <section class="section section-mint" aria-labelledby="needTitle">
+      <div class="container">
+        <h2 class="section-title" id="needTitle">Browse by care need</h2>
+        <p class="section-sub">Five common oral-care goals, each with plain-language guidance and a static product profile link.</p>
+        <div class="chip-row" style="margin-top:18px">
+        <a class="chip" href="care-guide.html#fresh-breath">Fresh breath <span class="chip-sub">· Cool botanical mint for long-lasting freshness after meals.</span></a>
+        <a class="chip" href="care-guide.html#whitening">Whitening <span class="chip-sub">· Gentle sea-salt mineral care that lifts surface stains.</span></a>
+        <a class="chip" href="care-guide.html#gum-care">Gum care <span class="chip-sub">· Soft foam and botanical extracts for everyday gum comfort.</span></a>
+        <a class="chip" href="care-guide.html#sensitive-relief">Sensitive relief <span class="chip-sub">· Low-abrasion formula for teeth that react to cold or sweet.</span></a>
+        <a class="chip" href="care-guide.html#overnight-repair">Overnight repair <span class="chip-sub">· Night-time botanical care that works while you sleep.</span></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured products -->
+    <section class="section" id="products" aria-labelledby="featuredTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="featuredTitle">Featured botanical care</h2>
+            <p class="section-sub">Four static product profiles — images, highlighted ingredients, usage and sample reviews. No purchase action or checkout.</p>
+          </div>
+          <a class="text-link" href="products.html">View all products</a>
+        </div>
+        <div class="product-grid">
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag ">Best seller</span>
+          <a href="product-fresh-mint.html" aria-label="View the Botanical Fresh Mint product profile">
+            <img src="./assets/images/product-fresh-mint.svg" alt="Darlie Botanical Fresh Mint toothpaste tube with green botanical accents" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-fresh-mint.html">Botanical Fresh Mint</a></h3>
+          <p class="card-meta">Cool botanical mint for long-lasting fresh breath.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.8 <span class="muted">(1,284 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-fresh-mint.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-blue">Night care</span>
+          <a href="product-overnight-repair.html" aria-label="View the Overnight Repair product profile">
+            <img src="./assets/images/product-overnight-repair.svg" alt="Darlie Overnight Repair toothpaste tube in calm blue packaging" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-overnight-repair.html">Overnight Repair</a></h3>
+          <p class="card-meta">Night-time botanical care that works while you sleep.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.6 <span class="muted">(642 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-overnight-repair.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-amber">Whitening</span>
+          <a href="product-sea-salt-whitening.html" aria-label="View the Sea Salt Whitening product profile">
+            <img src="./assets/images/product-sea-salt-whitening.svg" alt="Darlie Sea Salt Whitening toothpaste tube with blue botanical accents" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></h3>
+          <p class="card-meta">Gentle sea-salt mineral care that lifts surface stains.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.7 <span class="muted">(986 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-sea-salt-whitening.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-rose">Sensitive</span>
+          <a href="product-sensitive-gum.html" aria-label="View the Sensitive Gum Care product profile">
+            <img src="./assets/images/product-sensitive-gum.svg" alt="Darlie Sensitive Gum Care toothpaste tube in soft rose packaging" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-sensitive-gum.html">Sensitive Gum Care</a></h3>
+          <p class="card-meta">Low-abrasion care for sensitive teeth and gums.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.9 <span class="muted">(1,532 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-sensitive-gum.html">View product details</a></div>
+        </div>
+      </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Routines -->
+    <section class="section section-mint" id="routines" aria-labelledby="routineTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="routineTitle">Suggested daily routines</h2>
+            <p class="section-sub">Static routine combinations for morning, night and travel — educational pairings, not bundles for sale.</p>
+          </div>
+        </div>
+        <div class="routine-grid">
+      <article class="routine-card">
+        <img src="./assets/images/bundle-family.svg" alt="Static illustration for the Everyday Fresh Routine routine" width="480" height="360">
+        <div class="routine-body">
+          <h3>Everyday Fresh Routine</h3>
+          <p>A balanced daily pair: fresh mint in the morning and gentle sensitive care in the evening.</p>
+          <ul class="routine-includes">
+          <li><img src="./assets/icons/check.svg" alt="" width="16" height="16"><span>Botanical Fresh Mint — morning freshness</span></li>
+          <li><img src="./assets/icons/check.svg" alt="" width="16" height="16"><span>Sensitive Gum Care — gentle evening care</span></li>
+          </ul>
+          <p class="card-spec"><a href="product-fresh-mint.html">Botanical Fresh Mint</a> · <a href="product-sensitive-gum.html">Sensitive Gum Care</a></p>
+        </div>
+      </article>
+      <article class="routine-card">
+        <img src="./assets/images/bundle-whitening-duo.svg" alt="Static illustration for the Morning Whitening + Night Repair routine" width="480" height="360">
+        <div class="routine-body">
+          <h3>Morning Whitening + Night Repair</h3>
+          <p>Sea-salt whitening by day and overnight repair by night for a complete care rhythm.</p>
+          <ul class="routine-includes">
+          <li><img src="./assets/icons/check.svg" alt="" width="16" height="16"><span>Sea Salt Whitening — daytime stain care</span></li>
+          <li><img src="./assets/icons/check.svg" alt="" width="16" height="16"><span>Overnight Repair — calm night-time care</span></li>
+          </ul>
+          <p class="card-spec"><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a> · <a href="product-overnight-repair.html">Overnight Repair</a></p>
+        </div>
+      </article>
+      <article class="routine-card">
+        <img src="./assets/images/bundle-travel.svg" alt="Static illustration for the Travel & On-the-Go Routine routine" width="480" height="360">
+        <div class="routine-body">
+          <h3>Travel & On-the-Go Routine</h3>
+          <p>Two compact tubes for fresh breath and gentle whitening away from home.</p>
+          <ul class="routine-includes">
+          <li><img src="./assets/icons/check.svg" alt="" width="16" height="16"><span>Botanical Fresh Mint — everyday freshness</span></li>
+          <li><img src="./assets/icons/check.svg" alt="" width="16" height="16"><span>Sea Salt Whitening — gentle stain care</span></li>
+          </ul>
+          <p class="card-spec"><a href="product-fresh-mint.html">Botanical Fresh Mint</a> · <a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></p>
+        </div>
+      </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Knowledge teaser -->
+    <section class="section" aria-labelledby="knowledgeTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="knowledgeTitle">Oral-care knowledge to start with</h2>
+            <p class="section-sub">Short, evidence-friendly guides. The full set lives in the care guide.</p>
+          </div>
+          <a class="text-link" href="care-guide.html">Open the care guide</a>
+        </div>
+        <div class="article-grid">
+      <article class="article-card" id="brushing">
+        <h3><img src="./assets/icons/check.svg" alt="" width="22" height="22"> Correct brushing method</h3>
+        <p>Use the Bass technique: angle the brush at about 45° toward the gum line, make small gentle vibrations, and cover every surface of every tooth.</p>
+        <ul>
+          <li>Brush for about 2 minutes, twice a day.</li>
+          <li>Use a soft-bristle brush and pea-sized paste.</li>
+          <li>Clean the tongue gently for fresher breath.</li>
+        </ul>
+        <a class="text-link" href="care-guide.html#brushing">Read in the care guide</a>
+      </article>
+      <article class="article-card" id="fluoride">
+        <h3><img src="./assets/icons/shield.svg" alt="" width="22" height="22"> Fluoride and enamel</h3>
+        <p>Fluoride helps strengthen enamel and makes teeth more resistant to acid. It is a key reason many toothpastes include it.</p>
+        <ul>
+          <li>Spit after brushing; avoid heavy rinsing.</li>
+          <li>Children need age-appropriate amounts under supervision.</li>
+          <li>Check the tube label for fluoride guidance.</li>
+        </ul>
+        <a class="text-link" href="care-guide.html#fluoride">Read in the care guide</a>
+      </article>
+      <article class="article-card" id="sensitivity">
+        <h3><img src="./assets/icons/heart-small.svg" alt="" width="22" height="22"> Caring for sensitive teeth</h3>
+        <p>Sensitivity often comes from worn enamel or receding gums. A low-abrasion toothpaste, soft brush and gentle pressure help.</p>
+        <ul>
+          <li>Avoid aggressive brushing and acidic drinks.</li>
+          <li>Use sensitivity care consistently for weeks.</li>
+          <li>Persistent pain should be checked by a dentist.</li>
+        </ul>
+        <a class="text-link" href="care-guide.html#sensitivity">Read in the care guide</a>
+      </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Video placeholder -->
+    <section class="section video-section" aria-labelledby="videoTitle">
+      <div class="container video-wrap">
+        <div class="video-placeholder" role="img" aria-label="Brand film placeholder: a static video can be added at assets/video/botanical.mp4">
+          <div class="vp-overlay">
+            <span class="vp-play" aria-hidden="true"></span>
+            <strong>Brand film placeholder</strong>
+            <span>No JavaScript is used. Add a static <code>&lt;video&gt;</code> file at assets/video/botanical.mp4 and replace this poster when ready.</span>
+          </div>
+        </div>
+        <div class="video-copy">
+          <h2 id="videoTitle">See the botanical line in action</h2>
+          <p>A short captioned brand video can be embedded as plain HTML5 <code>&lt;video&gt;</code> markup without any script. The placeholder above keeps the layout stable until the video file is added.</p>
+          <p class="video-note">Tip: place your video at assets/video/botanical.mp4 and keep the poster image in assets/images/.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Info strip -->
+    <section class="info-strip" aria-label="Brand values">
+      <div class="container info-grid">
+        <div class="info-item"><img src="./assets/icons/leaf.svg" alt="" width="34" height="34"><div><h3>Botanical inspiration</h3><p>Mint, sea-salt minerals and plant extracts shape the concept.</p></div></div>
+        <div class="info-item"><img src="./assets/icons/shield.svg" alt="" width="34" height="34"><div><h3>Gentle daily care</h3><p>Low-abrasion, twice-daily routines suitable for everyday brushing.</p></div></div>
+        <div class="info-item"><img src="./assets/icons/sparkle.svg" alt="" width="34" height="34"><div><h3>Education first</h3><p>Clear guidance on brushing, fluoride, sensitivity and whitening.</p></div></div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+          <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+        </a>
+        <p>Darlie Botanical Fresh is a fictional student course project. This site is a static brand and oral-care education showcase — it does not sell products and has no checkout.</p>
+        <div class="footer-badges">
+          <span>No JavaScript</span><span>No forms</span><span>No online store</span>
+        </div>
+      </div>
+      <nav aria-label="Products">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="product-fresh-mint.html">Botanical Fresh Mint</a></li>
+          <li><a href="product-overnight-repair.html">Overnight Repair</a></li>
+          <li><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></li>
+          <li><a href="product-sensitive-gum.html">Sensitive Gum Care</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Care guide">
+        <h3>Care guide</h3>
+        <ul>
+          <li><a href="care-guide.html#fresh-breath">Fresh breath</a></li>
+          <li><a href="care-guide.html#whitening">Whitening</a></li>
+          <li><a href="care-guide.html#gum-care">Gum care</a></li>
+          <li><a href="care-guide.html#sensitive-relief">Sensitive relief</a></li>
+          <li><a href="care-guide.html#overnight-repair">Overnight repair</a></li>
+          <li><a href="care-guide.html#knowledge">Brushing basics</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Project">
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About this project</a></li>
+          <li><a href="./ACCESSIBILITY_REPORT.md">Accessibility report (Markdown)</a></li>
+          <li><a href="#main">Back to top</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Darlie Botanical Fresh · Educational project</span>
+      <span>Static HTML + CSS · GitHub Pages ready</span>
+    </div>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Static profile of Botanical Fresh Mint: ingredients, efficacy, usage, reference sizes, sample reviews and FAQ. No purchase action.">
+  <title>Botanical Fresh Mint — Darlie Botanical Fresh</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Darlie Botanical Fresh home">
+        <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+        <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html" aria-current="page">Products</a>
+        <a href="care-guide.html">Care Guide</a>
+        <a href="about.html">About</a>
+      </nav>
+      <span class="header-tag">Educational project</span>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span>
+          <a href="products.html">Products</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Botanical Fresh Mint</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section product-section" aria-labelledby="pName">
+      <div class="container product-layout">
+        <div class="product-gallery">
+          <div class="gallery-main">
+            <img src="./assets/images/product-fresh-mint.svg" alt="Darlie Botanical Fresh Mint toothpaste tube with green botanical accents" width="720" height="720">
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="card-tag ">Best seller</span>
+          <h1 id="pName">Botanical Fresh Mint</h1>
+          <div class="p-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.8 out of 5 · 1,284 sample reviews</span></div>
+          <p class="p-short">Cool botanical mint for long-lasting fresh breath.</p>
+          <p class="p-desc">A crisp mint blend with botanical leaf extracts delivers a clean, cool feeling that lasts. The gentle foam reaches between teeth and leaves breath fresh after coffee, meals and a long day. This is a static product profile for a fictional student concept.</p>
+          <ul class="p-meta-list">
+            <li><img src="./assets/icons/leaf.svg" alt="" width="20" height="20"><span><strong>Care needs:</strong> Fresh breath, gum care</span></li>
+            <li><img src="./assets/icons/shield.svg" alt="" width="20" height="20"><span><strong>Fluoride:</strong> Yes — fluoride to help strengthen enamel; see the full ingredient list on the tube.</span></li>
+          </ul>
+
+          <h2>Reference sizes and sample price</h2>
+          <table class="spec-table">
+            <thead>
+              <tr><th scope="col">Reference size</th><th scope="col">Sample reference price</th></tr>
+            </thead>
+            <tbody>
+        <tr><td>120 g</td><td>€3.90 <span class="muted">(sample reference)</span></td></tr>
+        <tr><td>180 g</td><td>€5.40 <span class="muted">(sample reference)</span></td></tr>
+        <tr><td>2-pack · 120 g</td><td>€7.20 <span class="muted">(sample reference)</span></td></tr>
+            </tbody>
+          </table>
+          <p class="spec-note">Reference prices are sample data for this course project only. This static page does not sell products and has no cart, checkout or purchase button.</p>
+
+          <h2>Highlighted ingredients and efficacy</h2>
+          <p class="p-desc">Botanical mint oils and fluoride are the highlighted concept ingredients. Exact INCI names, concentrations and regulatory claims are not reproduced here; always read the physical packaging.</p>
+          <div class="benefit-grid">
+      <div class="benefit-item"><img src="./assets/icons/leaf.svg" alt="" width="24" height="24"><div><strong>Botanical mint</strong><span>Natural mint oils give a clean, cool finish.</span></div></div>
+      <div class="benefit-item"><img src="./assets/icons/shield.svg" alt="" width="24" height="24"><div><strong>Gentle daily care</strong><span>Low-abrasion formula suitable for twice-daily use.</span></div></div>
+      <div class="benefit-item"><img src="./assets/icons/clock.svg" alt="" width="24" height="24"><div><strong>Long-lasting freshness</strong><span>The fresh feeling stays with you for hours after brushing.</span></div></div>
+          </div>
+
+          <h2>Who it is for</h2>
+          <p class="p-desc">Anyone who wants a clean, cool feeling and long-lasting freshness, and who brushes twice daily. The mint is invigorating; people with easily irritated gums may prefer the Sensitive Gum Care variant.</p>
+
+          <h2>How to use</h2>
+          <ol class="steps">
+      <li>Use a pea-sized amount on a soft-bristle toothbrush.</li>
+      <li>Brush for about two minutes, twice a day, with gentle circular motions along the gum line.</li>
+      <li>Spit out excess foam; avoid rinsing heavily immediately after brushing so fluoride can remain on the enamel.</li>
+          </ol>
+
+          <div class="callout callout-rose"><img src="./assets/icons/leaf.svg" alt="" width="22" height="22"><p>Mint is invigorating. If your gums are easily irritated, try the Sensitive Gum Care variant.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-mint" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <h2 id="reviewsTitle">Customer reviews (static sample)</h2>
+        <div class="review-summary">
+          <span class="big">4.8</span><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>1,284 sample reviews · average 4.8 out of 5</span>
+        </div>
+        <ul class="review-list">
+      <li class="review-item">
+        <div class="review-head">
+          <strong>Emma L. <span class="verified"><img src="./assets/icons/check.svg" alt="" width="14" height="14"> Verified sample review</span></strong>
+          <span class="review-date">2026-10-02</span>
+        </div>
+        <div class="review-head" style="margin-bottom:6px"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span class="muted" style="font-size:13px">5 / 5</span></div>
+        <p>The mint is not harsh at all and my breath stays fresh until lunch. The tube looks lovely on the sink.</p>
+      </li>
+      <li class="review-item">
+        <div class="review-head">
+          <strong>Daniel K. <span class="verified"><img src="./assets/icons/check.svg" alt="" width="14" height="14"> Verified sample review</span></strong>
+          <span class="review-date">2026-09-18</span>
+        </div>
+        <div class="review-head" style="margin-bottom:6px"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span class="muted" style="font-size:13px">5 / 5</span></div>
+        <p>Great value for 120 g. Foam is soft and the green botanical design feels premium.</p>
+      </li>
+      <li class="review-item">
+        <div class="review-head">
+          <strong>Mei T. <span class="verified"><img src="./assets/icons/check.svg" alt="" width="14" height="14"> Verified sample review</span></strong>
+          <span class="review-date">2026-08-30</span>
+        </div>
+        <div class="review-head" style="margin-bottom:6px"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span class="muted" style="font-size:13px">4 / 5</span></div>
+        <p>Fresh and clean. I wish the cap closed a little tighter, but overall a solid daily toothpaste.</p>
+      </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faqTitle">
+      <div class="container">
+        <h2 id="faqTitle">Frequently asked questions</h2>
+        <div class="faq-list">
+      <details class="faq-item">
+        <summary>Is this toothpaste suitable for daily use?</summary>
+        <div class="faq-body"><p>Yes. It is formulated for twice-daily brushing and is gentle enough for regular use.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Does it contain fluoride?</summary>
+        <div class="faq-body"><p>Yes, it contains fluoride to help strengthen enamel. Check the full ingredient list on the tube.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>How long does one 120 g tube last?</summary>
+        <div class="faq-body"><p>With twice-daily brushing, a 120 g tube typically lasts about 6–8 weeks for one person.</p></div>
+      </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-mint" aria-labelledby="relatedTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="relatedTitle">Explore other products</h2>
+            <p class="section-sub">More static profiles to browse by care need.</p>
+          </div>
+          <a class="text-link" href="products.html">View all products</a>
+        </div>
+        <div class="product-grid">
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-blue">Night care</span>
+          <a href="product-overnight-repair.html" aria-label="View the Overnight Repair product profile">
+            <img src="./assets/images/product-overnight-repair.svg" alt="Darlie Overnight Repair toothpaste tube in calm blue packaging" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-overnight-repair.html">Overnight Repair</a></h3>
+          <p class="card-meta">Night-time botanical care that works while you sleep.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.6 <span class="muted">(642 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-overnight-repair.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-amber">Whitening</span>
+          <a href="product-sea-salt-whitening.html" aria-label="View the Sea Salt Whitening product profile">
+            <img src="./assets/images/product-sea-salt-whitening.svg" alt="Darlie Sea Salt Whitening toothpaste tube with blue botanical accents" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></h3>
+          <p class="card-meta">Gentle sea-salt mineral care that lifts surface stains.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.7 <span class="muted">(986 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-sea-salt-whitening.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-rose">Sensitive</span>
+          <a href="product-sensitive-gum.html" aria-label="View the Sensitive Gum Care product profile">
+            <img src="./assets/images/product-sensitive-gum.svg" alt="Darlie Sensitive Gum Care toothpaste tube in soft rose packaging" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-sensitive-gum.html">Sensitive Gum Care</a></h3>
+          <p class="card-meta">Low-abrasion care for sensitive teeth and gums.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.9 <span class="muted">(1,532 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-sensitive-gum.html">View product details</a></div>
+        </div>
+      </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+          <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+        </a>
+        <p>Darlie Botanical Fresh is a fictional student course project. This site is a static brand and oral-care education showcase — it does not sell products and has no checkout.</p>
+        <div class="footer-badges">
+          <span>No JavaScript</span><span>No forms</span><span>No online store</span>
+        </div>
+      </div>
+      <nav aria-label="Products">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="product-fresh-mint.html">Botanical Fresh Mint</a></li>
+          <li><a href="product-overnight-repair.html">Overnight Repair</a></li>
+          <li><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></li>
+          <li><a href="product-sensitive-gum.html">Sensitive Gum Care</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Care guide">
+        <h3>Care guide</h3>
+        <ul>
+          <li><a href="care-guide.html#fresh-breath">Fresh breath</a></li>
+          <li><a href="care-guide.html#whitening">Whitening</a></li>
+          <li><a href="care-guide.html#gum-care">Gum care</a></li>
+          <li><a href="care-guide.html#sensitive-relief">Sensitive relief</a></li>
+          <li><a href="care-guide.html#overnight-repair">Overnight repair</a></li>
+          <li><a href="care-guide.html#knowledge">Brushing basics</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Project">
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About this project</a></li>
+          <li><a href="./ACCESSIBILITY_REPORT.md">Accessibility report (Markdown)</a></li>
+          <li><a href="#main">Back to top</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Darlie Botanical Fresh · Educational project</span>
+      <span>Static HTML + CSS · GitHub Pages ready</span>
+    </div>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Static profile of Overnight Repair: ingredients, efficacy, usage, reference sizes, sample reviews and FAQ. No purchase action.">
+  <title>Overnight Repair — Darlie Botanical Fresh</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Darlie Botanical Fresh home">
+        <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+        <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html" aria-current="page">Products</a>
+        <a href="care-guide.html">Care Guide</a>
+        <a href="about.html">About</a>
+      </nav>
+      <span class="header-tag">Educational project</span>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span>
+          <a href="products.html">Products</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Overnight Repair</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section product-section" aria-labelledby="pName">
+      <div class="container product-layout">
+        <div class="product-gallery">
+          <div class="gallery-main">
+            <img src="./assets/images/product-overnight-repair.svg" alt="Darlie Overnight Repair toothpaste tube in calm blue packaging" width="720" height="720">
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="card-tag tag-blue">Night care</span>
+          <h1 id="pName">Overnight Repair</h1>
+          <div class="p-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.6 out of 5 · 642 sample reviews</span></div>
+          <p class="p-short">Night-time botanical care that works while you sleep.</p>
+          <p class="p-desc">A calm, low-mint evening formula with botanical extracts that cleans gently and leaves a protective feel through the night. Use as your last brush before bed. This is a static product profile for a fictional student concept.</p>
+          <ul class="p-meta-list">
+            <li><img src="./assets/icons/leaf.svg" alt="" width="20" height="20"><span><strong>Care needs:</strong> Overnight repair, gum care</span></li>
+            <li><img src="./assets/icons/shield.svg" alt="" width="20" height="20"><span><strong>Fluoride:</strong> Yes — fluoride and minerals support overnight enamel care; see the tube label.</span></li>
+          </ul>
+
+          <h2>Reference sizes and sample price</h2>
+          <table class="spec-table">
+            <thead>
+              <tr><th scope="col">Reference size</th><th scope="col">Sample reference price</th></tr>
+            </thead>
+            <tbody>
+        <tr><td>120 g</td><td>€4.20 <span class="muted">(sample reference)</span></td></tr>
+        <tr><td>180 g</td><td>€5.70 <span class="muted">(sample reference)</span></td></tr>
+        <tr><td>2-pack · 120 g</td><td>€7.80 <span class="muted">(sample reference)</span></td></tr>
+            </tbody>
+          </table>
+          <p class="spec-note">Reference prices are sample data for this course project only. This static page does not sell products and has no cart, checkout or purchase button.</p>
+
+          <h2>Highlighted ingredients and efficacy</h2>
+          <p class="p-desc">Low-mint botanical extracts and fluoride are the highlighted concept ingredients. Exact ingredients appear on the physical tube.</p>
+          <div class="benefit-grid">
+      <div class="benefit-item"><img src="./assets/icons/clock.svg" alt="" width="24" height="24"><div><strong>Overnight care</strong><span>Designed for the last brush of the day.</span></div></div>
+      <div class="benefit-item"><img src="./assets/icons/leaf.svg" alt="" width="24" height="24"><div><strong>Calming botanicals</strong><span>Soft herbal notes with a gentle, low-mint taste.</span></div></div>
+      <div class="benefit-item"><img src="./assets/icons/shield.svg" alt="" width="24" height="24"><div><strong>Enamel support</strong><span>Fluoride and minerals support overnight enamel care.</span></div></div>
+          </div>
+
+          <h2>Who it is for</h2>
+          <p class="p-desc">People who prefer a gentle, low-mint evening toothpaste and a calm night-time routine. For cold-sensitivity, the Sensitive Gum Care variant is recommended.</p>
+
+          <h2>How to use</h2>
+          <ol class="steps">
+      <li>Use it for your final brush before bed, with a pea-sized amount.</li>
+      <li>Brush gently for about two minutes and spit out excess foam.</li>
+      <li>Avoid eating or drinking for at least 30 minutes after brushing so the fluoride can work.</li>
+          </ol>
+
+          <div class="callout callout-green"><img src="./assets/icons/leaf.svg" alt="" width="22" height="22"><p>If you prefer no strong mint at night, this low-mint variant is a good place to start.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-mint" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <h2 id="reviewsTitle">Customer reviews (static sample)</h2>
+        <div class="review-summary">
+          <span class="big">4.6</span><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>642 sample reviews · average 4.6 out of 5</span>
+        </div>
+        <ul class="review-list">
+      <li class="review-item">
+        <div class="review-head">
+          <strong>Sofia R. <span class="verified"><img src="./assets/icons/check.svg" alt="" width="14" height="14"> Verified sample review</span></strong>
+          <span class="review-date">2026-10-11</span>
+        </div>
+        <div class="review-head" style="margin-bottom:6px"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span class="muted" style="font-size:13px">5 / 5</span></div>
+        <p>The evening taste is much softer than regular mint. I wake up with a clean mouth.</p>
+      </li>
+      <li class="review-item">
+        <div class="review-head">
+          <strong>Wei H. <span class="verified"><img src="./assets/icons/check.svg" alt="" width="14" height="14"> Verified sample review</span></strong>
+          <span class="review-date">2026-09-02</span>
+        </div>
+        <div class="review-head" style="margin-bottom:6px"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span class="muted" style="font-size:13px">4 / 5</span></div>
+        <p>Good for night use. The blue tube is calm and the foam is fine.</p>
+      </li>
+      <li class="review-item">
+        <div class="review-head">
+          <strong>Aisha M. <span class="verified"><img src="./assets/icons/check.svg" alt="" width="14" height="14"> Verified sample review</span></strong>
+          <span class="review-date">2026-07-21</span>
+        </div>
+        <div class="review-head" style="margin-bottom:6px"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span class="muted" style="font-size:13px">5 / 5</span></div>
+        <p>My partner and I use it every night. It does not disturb sleep with strong flavour.</p>
+      </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faqTitle">
+      <div class="container">
+        <h2 id="faqTitle">Frequently asked questions</h2>
+        <div class="faq-list">
+      <details class="faq-item">
+        <summary>When should I use Overnight Repair?</summary>
+        <div class="faq-body"><p>Use it for your final brush before bed, then avoid eating or drinking for at least 30 minutes.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Is it suitable for sensitive teeth?</summary>
+        <div class="faq-body"><p>It is low-mint and gentle, but for cold-sensitivity we recommend the Sensitive Gum variant.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Can I use it in the morning too?</summary>
+        <div class="faq-body"><p>Yes, but the Fresh Mint variant is designed for a stronger morning freshness.</p></div>
+      </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-mint" aria-labelledby="relatedTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="relatedTitle">Explore other products</h2>
+            <p class="section-sub">More static profiles to browse by care need.</p>
+          </div>
+          <a class="text-link" href="products.html">View all products</a>
+        </div>
+        <div class="product-grid">
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag ">Best seller</span>
+          <a href="product-fresh-mint.html" aria-label="View the Botanical Fresh Mint product profile">
+            <img src="./assets/images/product-fresh-mint.svg" alt="Darlie Botanical Fresh Mint toothpaste tube with green botanical accents" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-fresh-mint.html">Botanical Fresh Mint</a></h3>
+          <p class="card-meta">Cool botanical mint for long-lasting fresh breath.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.8 <span class="muted">(1,284 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-fresh-mint.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-amber">Whitening</span>
+          <a href="product-sea-salt-whitening.html" aria-label="View the Sea Salt Whitening product profile">
+            <img src="./assets/images/product-sea-salt-whitening.svg" alt="Darlie Sea Salt Whitening toothpaste tube with blue botanical accents" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></h3>
+          <p class="card-meta">Gentle sea-salt mineral care that lifts surface stains.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.7 <span class="muted">(986 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-sea-salt-whitening.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-rose">Sensitive</span>
+          <a href="product-sensitive-gum.html" aria-label="View the Sensitive Gum Care product profile">
+            <img src="./assets/images/product-sensitive-gum.svg" alt="Darlie Sensitive Gum Care toothpaste tube in soft rose packaging" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-sensitive-gum.html">Sensitive Gum Care</a></h3>
+          <p class="card-meta">Low-abrasion care for sensitive teeth and gums.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.9 <span class="muted">(1,532 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-sensitive-gum.html">View product details</a></div>
+        </div>
+      </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+          <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+        </a>
+        <p>Darlie Botanical Fresh is a fictional student course project. This site is a static brand and oral-care education showcase — it does not sell products and has no checkout.</p>
+        <div class="footer-badges">
+          <span>No JavaScript</span><span>No forms</span><span>No online store</span>
+        </div>
+      </div>
+      <nav aria-label="Products">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="product-fresh-mint.html">Botanical Fresh Mint</a></li>
+          <li><a href="product-overnight-repair.html">Overnight Repair</a></li>
+          <li><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></li>
+          <li><a href="product-sensitive-gum.html">Sensitive Gum Care</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Care guide">
+        <h3>Care guide</h3>
+        <ul>
+          <li><a href="care-guide.html#fresh-breath">Fresh breath</a></li>
+          <li><a href="care-guide.html#whitening">Whitening</a></li>
+          <li><a href="care-guide.html#gum-care">Gum care</a></li>
+          <li><a href="care-guide.html#sensitive-relief">Sensitive relief</a></li>
+          <li><a href="care-guide.html#overnight-repair">Overnight repair</a></li>
+          <li><a href="care-guide.html#knowledge">Brushing basics</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Project">
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About this project</a></li>
+          <li><a href="./ACCESSIBILITY_REPORT.md">Accessibility report (Markdown)</a></li>
+          <li><a href="#main">Back to top</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Darlie Botanical Fresh · Educational project</span>
+      <span>Static HTML + CSS · GitHub Pages ready</span>
+    </div>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Static product profiles for Darlie Botanical Fresh: Fresh Mint, Overnight Repair, Sea Salt Whitening and Sensitive Gum Care. No online store.">
+  <title>Products — Darlie Botanical Fresh</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Darlie Botanical Fresh home">
+        <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+        <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html" aria-current="page">Products</a>
+        <a href="care-guide.html">Care Guide</a>
+        <a href="about.html">About</a>
+      </nav>
+      <span class="header-tag">Educational project</span>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Products</span>
+        </nav>
+        <h1>Products</h1>
+        <p class="page-sub">Four static product profiles for the fictional Darlie Botanical Fresh concept. Each page shows the image, highlighted ingredients, efficacy, target users, usage method, reference sizes, sample reviews and FAQ. There are no purchase controls, checkout or payment flow.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="productGridTitle">
+      <div class="container">
+        <h2 class="section-title" id="productGridTitle" style="margin-bottom:20px">All four profiles</h2>
+        <div class="product-grid">
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag ">Best seller</span>
+          <a href="product-fresh-mint.html" aria-label="View the Botanical Fresh Mint product profile">
+            <img src="./assets/images/product-fresh-mint.svg" alt="Darlie Botanical Fresh Mint toothpaste tube with green botanical accents" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-fresh-mint.html">Botanical Fresh Mint</a></h3>
+          <p class="card-meta">Cool botanical mint for long-lasting fresh breath.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.8 <span class="muted">(1,284 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-fresh-mint.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-blue">Night care</span>
+          <a href="product-overnight-repair.html" aria-label="View the Overnight Repair product profile">
+            <img src="./assets/images/product-overnight-repair.svg" alt="Darlie Overnight Repair toothpaste tube in calm blue packaging" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-overnight-repair.html">Overnight Repair</a></h3>
+          <p class="card-meta">Night-time botanical care that works while you sleep.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.6 <span class="muted">(642 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-overnight-repair.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-amber">Whitening</span>
+          <a href="product-sea-salt-whitening.html" aria-label="View the Sea Salt Whitening product profile">
+            <img src="./assets/images/product-sea-salt-whitening.svg" alt="Darlie Sea Salt Whitening toothpaste tube with blue botanical accents" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></h3>
+          <p class="card-meta">Gentle sea-salt mineral care that lifts surface stains.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.7 <span class="muted">(986 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-sea-salt-whitening.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-rose">Sensitive</span>
+          <a href="product-sensitive-gum.html" aria-label="View the Sensitive Gum Care product profile">
+            <img src="./assets/images/product-sensitive-gum.svg" alt="Darlie Sensitive Gum Care toothpaste tube in soft rose packaging" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-sensitive-gum.html">Sensitive Gum Care</a></h3>
+          <p class="card-meta">Low-abrasion care for sensitive teeth and gums.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.9 <span class="muted">(1,532 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-sensitive-gum.html">View product details</a></div>
+        </div>
+      </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-mint" aria-labelledby="glanceTitle">
+      <div class="container">
+        <h2 class="section-title" id="glanceTitle">Product at a glance</h2>
+        <p class="section-sub">Static reference information for comparison reading. Prices are sample data for this course project and are not a purchase offer.</p>
+        <div class="table-wrap">
+          <table class="spec-table">
+            <colgroup>
+              <col style="width:17%"><col style="width:10%"><col style="width:16%"><col style="width:22%"><col style="width:18%"><col style="width:17%">
+            </colgroup>
+            <thead>
+              <tr><th scope="col">Product</th><th scope="col">Tag</th><th scope="col">Sample rating</th><th scope="col">Reference sizes &amp; sample price</th><th scope="col">Fluoride</th><th scope="col">Care needs</th></tr>
+            </thead>
+            <tbody>
+        <tr>
+          <td><a href="product-fresh-mint.html">Botanical Fresh Mint</a></td>
+          <td>Best seller</td>
+          <td>4.8 / 5 (1,284 reviews)</td>
+          <td>120 g — €3.90<br>180 g — €5.40<br>2-pack · 120 g — €7.20</td>
+          <td>Yes — fluoride; see the tube label</td>
+          <td>Fresh breath, gum care</td>
+        </tr>
+        <tr>
+          <td><a href="product-overnight-repair.html">Overnight Repair</a></td>
+          <td>Night care</td>
+          <td>4.6 / 5 (642 reviews)</td>
+          <td>120 g — €4.20<br>180 g — €5.70<br>2-pack · 120 g — €7.80</td>
+          <td>Yes — fluoride; see the tube label</td>
+          <td>Overnight repair, gum care</td>
+        </tr>
+        <tr>
+          <td><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></td>
+          <td>Whitening</td>
+          <td>4.7 / 5 (986 reviews)</td>
+          <td>120 g — €3.90<br>180 g — €5.40<br>2-pack · 120 g — €7.20</td>
+          <td>Yes — fluoride; see the tube label</td>
+          <td>Whitening</td>
+        </tr>
+        <tr>
+          <td><a href="product-sensitive-gum.html">Sensitive Gum Care</a></td>
+          <td>Sensitive</td>
+          <td>4.9 / 5 (1,532 reviews)</td>
+          <td>120 g — €4.10<br>180 g — €5.60<br>2-pack · 120 g — €7.60</td>
+          <td>Yes — fluoride; see the tube label</td>
+          <td>Sensitive relief, gum care</td>
+        </tr>
+            </tbody>
+          </table>
+        </div>
+        <p class="spec-note">Reference prices are illustrative only. This site has no cart, payment or order flow.</p>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="chooseTitle">
+      <div class="container">
+        <h2 class="section-title" id="chooseTitle">Choosing a product</h2>
+        <div class="faq-list" style="margin-top:16px">
+      <details class="faq-item">
+        <summary>Which product should I start with?</summary>
+        <div class="faq-body"><p>If you want everyday freshness, start with Botanical Fresh Mint. If you have sensitive teeth or gums, choose Sensitive Gum Care. For gentle whitening, consider Sea Salt Whitening, and for a calm night routine, Overnight Repair.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Can I combine products?</summary>
+        <div class="faq-body"><p>Yes. A common static routine is whitening in the morning and sensitive care at night, or fresh mint in the morning and a gentle variant in the evening. See the suggested routines on the home page.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Are these real products?</summary>
+        <div class="faq-body"><p>No. Darlie Botanical Fresh is a fictional student concept. Product names, prices, ratings and reviews are sample content for a web-design and accessibility course assignment.</p></div>
+      </details>
+        </div>
+        <div class="callout callout-green" style="margin-top:24px"><img src="./assets/icons/leaf.svg" alt="" width="22" height="22"><p>Not sure which care need fits? <a href="care-guide.html">Read the oral-care guide</a> for plain-language guidance on fresh breath, whitening, gum care, sensitivity and night repair.</p></div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+          <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+        </a>
+        <p>Darlie Botanical Fresh is a fictional student course project. This site is a static brand and oral-care education showcase — it does not sell products and has no checkout.</p>
+        <div class="footer-badges">
+          <span>No JavaScript</span><span>No forms</span><span>No online store</span>
+        </div>
+      </div>
+      <nav aria-label="Products">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="product-fresh-mint.html">Botanical Fresh Mint</a></li>
+          <li><a href="product-overnight-repair.html">Overnight Repair</a></li>
+          <li><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></li>
+          <li><a href="product-sensitive-gum.html">Sensitive Gum Care</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Care guide">
+        <h3>Care guide</h3>
+        <ul>
+          <li><a href="care-guide.html#fresh-breath">Fresh breath</a></li>
+          <li><a href="care-guide.html#whitening">Whitening</a></li>
+          <li><a href="care-guide.html#gum-care">Gum care</a></li>
+          <li><a href="care-guide.html#sensitive-relief">Sensitive relief</a></li>
+          <li><a href="care-guide.html#overnight-repair">Overnight repair</a></li>
+          <li><a href="care-guide.html#knowledge">Brushing basics</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Project">
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About this project</a></li>
+          <li><a href="./ACCESSIBILITY_REPORT.md">Accessibility report (Markdown)</a></li>
+          <li><a href="#main">Back to top</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Darlie Botanical Fresh · Educational project</span>
+      <span>Static HTML + CSS · GitHub Pages ready</span>
+    </div>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Static profile of Sea Salt Whitening: ingredients, efficacy, usage, reference sizes, sample reviews and FAQ. No purchase action.">
+  <title>Sea Salt Whitening — Darlie Botanical Fresh</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Darlie Botanical Fresh home">
+        <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+        <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html" aria-current="page">Products</a>
+        <a href="care-guide.html">Care Guide</a>
+        <a href="about.html">About</a>
+      </nav>
+      <span class="header-tag">Educational project</span>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span>
+          <a href="products.html">Products</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Sea Salt Whitening</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section product-section" aria-labelledby="pName">
+      <div class="container product-layout">
+        <div class="product-gallery">
+          <div class="gallery-main">
+            <img src="./assets/images/product-sea-salt-whitening.svg" alt="Darlie Sea Salt Whitening toothpaste tube with blue botanical accents" width="720" height="720">
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="card-tag tag-amber">Whitening</span>
+          <h1 id="pName">Sea Salt Whitening</h1>
+          <div class="p-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.7 out of 5 · 986 sample reviews</span></div>
+          <p class="p-short">Gentle sea-salt mineral care that lifts surface stains.</p>
+          <p class="p-desc">Sea-salt minerals and a mild polishing system help remove everyday surface stains from tea, coffee and berries, while botanical mint keeps the mouth fresh. Whitening is gradual and gentle. This is a static product profile for a fictional student concept.</p>
+          <ul class="p-meta-list">
+            <li><img src="./assets/icons/leaf.svg" alt="" width="20" height="20"><span><strong>Care needs:</strong> Whitening</span></li>
+            <li><img src="./assets/icons/shield.svg" alt="" width="20" height="20"><span><strong>Fluoride:</strong> Yes — fluoride is included; see the full ingredient list on the tube.</span></li>
+          </ul>
+
+          <h2>Reference sizes and sample price</h2>
+          <table class="spec-table">
+            <thead>
+              <tr><th scope="col">Reference size</th><th scope="col">Sample reference price</th></tr>
+            </thead>
+            <tbody>
+        <tr><td>120 g</td><td>€3.90 <span class="muted">(sample reference)</span></td></tr>
+        <tr><td>180 g</td><td>€5.40 <span class="muted">(sample reference)</span></td></tr>
+        <tr><td>2-pack · 120 g</td><td>€7.20 <span class="muted">(sample reference)</span></td></tr>
+            </tbody>
+          </table>
+          <p class="spec-note">Reference prices are sample data for this course project only. This static page does not sell products and has no cart, checkout or purchase button.</p>
+
+          <h2>Highlighted ingredients and efficacy</h2>
+          <p class="p-desc">Sea-salt minerals, a mild polishing system and fluoride are the highlighted concept ingredients. Exact ingredients appear on the physical tube.</p>
+          <div class="benefit-grid">
+      <div class="benefit-item"><img src="./assets/icons/sparkle.svg" alt="" width="24" height="24"><div><strong>Gentle whitening</strong><span>Mild polishing lifts surface stains without harsh abrasion.</span></div></div>
+      <div class="benefit-item"><img src="./assets/icons/leaf.svg" alt="" width="24" height="24"><div><strong>Sea-salt minerals</strong><span>Natural mineral care supports a clean, smooth feel.</span></div></div>
+      <div class="benefit-item"><img src="./assets/icons/shield.svg" alt="" width="24" height="24"><div><strong>Enamel friendly</strong><span>Formulated for daily use on stained teeth.</span></div></div>
+          </div>
+
+          <h2>Who it is for</h2>
+          <p class="p-desc">People with surface stains from tea, coffee or berries who want gradual, gentle whitening. If you already have tooth sensitivity, choose Sensitive Gum Care instead.</p>
+
+          <h2>How to use</h2>
+          <ol class="steps">
+      <li>Brush twice daily with soft pressure; avoid aggressive horizontal scrubbing.</li>
+      <li>For a balanced routine, many users alternate whitening in the morning with sensitive care at night.</li>
+      <li>Pair with a soft-bristle brush and limit frequent acidic drinks to protect enamel.</li>
+          </ol>
+
+          <div class="callout callout-amber"><img src="./assets/icons/leaf.svg" alt="" width="22" height="22"><p>Whitening formulas can feel sensitive for some people. If you have tooth sensitivity, choose Sensitive Gum instead.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-mint" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <h2 id="reviewsTitle">Customer reviews (static sample)</h2>
+        <div class="review-summary">
+          <span class="big">4.7</span><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>986 sample reviews · average 4.7 out of 5</span>
+        </div>
+        <ul class="review-list">
+      <li class="review-item">
+        <div class="review-head">
+          <strong>Lucy P. <span class="verified"><img src="./assets/icons/check.svg" alt="" width="14" height="14"> Verified sample review</span></strong>
+          <span class="review-date">2026-10-08</span>
+        </div>
+        <div class="review-head" style="margin-bottom:6px"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span class="muted" style="font-size:13px">5 / 5</span></div>
+        <p>After three weeks my coffee stains look lighter and my teeth do not feel rough. Nice mild mint.</p>
+      </li>
+      <li class="review-item">
+        <div class="review-head">
+          <strong>Tom W. <span class="verified"><img src="./assets/icons/check.svg" alt="" width="14" height="14"> Verified sample review</span></strong>
+          <span class="review-date">2026-09-25</span>
+        </div>
+        <div class="review-head" style="margin-bottom:6px"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span class="muted" style="font-size:13px">4 / 5</span></div>
+        <p>Good whitening toothpaste for the price. I use it alternate days with the sensitive one.</p>
+      </li>
+      <li class="review-item">
+        <div class="review-head">
+          <strong>Yuki S. <span class="verified"><img src="./assets/icons/check.svg" alt="" width="14" height="14"> Verified sample review</span></strong>
+          <span class="review-date">2026-08-14</span>
+        </div>
+        <div class="review-head" style="margin-bottom:6px"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span class="muted" style="font-size:13px">5 / 5</span></div>
+        <p>The sea-salt taste is subtle and clean. Packaging is beautiful and recyclable-looking.</p>
+      </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faqTitle">
+      <div class="container">
+        <h2 id="faqTitle">Frequently asked questions</h2>
+        <div class="faq-list">
+      <details class="faq-item">
+        <summary>How soon will I see whitening results?</summary>
+        <div class="faq-body"><p>Most users notice a cleaner look after 2–4 weeks of twice-daily use; results vary with diet and enamel.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Does it damage enamel?</summary>
+        <div class="faq-body"><p>It uses a mild polishing system and is designed for daily use. Avoid aggressive brushing.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Can I use it with a sensitive toothpaste?</summary>
+        <div class="faq-body"><p>Yes. Many customers alternate: whitening in the morning, sensitive care at night.</p></div>
+      </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-mint" aria-labelledby="relatedTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="relatedTitle">Explore other products</h2>
+            <p class="section-sub">More static profiles to browse by care need.</p>
+          </div>
+          <a class="text-link" href="products.html">View all products</a>
+        </div>
+        <div class="product-grid">
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag ">Best seller</span>
+          <a href="product-fresh-mint.html" aria-label="View the Botanical Fresh Mint product profile">
+            <img src="./assets/images/product-fresh-mint.svg" alt="Darlie Botanical Fresh Mint toothpaste tube with green botanical accents" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-fresh-mint.html">Botanical Fresh Mint</a></h3>
+          <p class="card-meta">Cool botanical mint for long-lasting fresh breath.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.8 <span class="muted">(1,284 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-fresh-mint.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-blue">Night care</span>
+          <a href="product-overnight-repair.html" aria-label="View the Overnight Repair product profile">
+            <img src="./assets/images/product-overnight-repair.svg" alt="Darlie Overnight Repair toothpaste tube in calm blue packaging" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-overnight-repair.html">Overnight Repair</a></h3>
+          <p class="card-meta">Night-time botanical care that works while you sleep.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.6 <span class="muted">(642 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-overnight-repair.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-rose">Sensitive</span>
+          <a href="product-sensitive-gum.html" aria-label="View the Sensitive Gum Care product profile">
+            <img src="./assets/images/product-sensitive-gum.svg" alt="Darlie Sensitive Gum Care toothpaste tube in soft rose packaging" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-sensitive-gum.html">Sensitive Gum Care</a></h3>
+          <p class="card-meta">Low-abrasion care for sensitive teeth and gums.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.9 <span class="muted">(1,532 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-sensitive-gum.html">View product details</a></div>
+        </div>
+      </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+          <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+        </a>
+        <p>Darlie Botanical Fresh is a fictional student course project. This site is a static brand and oral-care education showcase — it does not sell products and has no checkout.</p>
+        <div class="footer-badges">
+          <span>No JavaScript</span><span>No forms</span><span>No online store</span>
+        </div>
+      </div>
+      <nav aria-label="Products">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="product-fresh-mint.html">Botanical Fresh Mint</a></li>
+          <li><a href="product-overnight-repair.html">Overnight Repair</a></li>
+          <li><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></li>
+          <li><a href="product-sensitive-gum.html">Sensitive Gum Care</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Care guide">
+        <h3>Care guide</h3>
+        <ul>
+          <li><a href="care-guide.html#fresh-breath">Fresh breath</a></li>
+          <li><a href="care-guide.html#whitening">Whitening</a></li>
+          <li><a href="care-guide.html#gum-care">Gum care</a></li>
+          <li><a href="care-guide.html#sensitive-relief">Sensitive relief</a></li>
+          <li><a href="care-guide.html#overnight-repair">Overnight repair</a></li>
+          <li><a href="care-guide.html#knowledge">Brushing basics</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Project">
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About this project</a></li>
+          <li><a href="./ACCESSIBILITY_REPORT.md">Accessibility report (Markdown)</a></li>
+          <li><a href="#main">Back to top</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Darlie Botanical Fresh · Educational project</span>
+      <span>Static HTML + CSS · GitHub Pages ready</span>
+    </div>
+  </footer>
+</body>
+</html>
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Static profile of Sensitive Gum Care: ingredients, efficacy, usage, reference sizes, sample reviews and FAQ. No purchase action.">
+  <title>Sensitive Gum Care — Darlie Botanical Fresh</title>
+  <link rel="icon" type="image/svg+xml" href="./assets/icons/logo-mark.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@500;600;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./css/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a class="logo" href="index.html" aria-label="Darlie Botanical Fresh home">
+        <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+        <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+      </a>
+      <nav class="main-nav" aria-label="Main navigation">
+        <a href="index.html">Home</a>
+        <a href="products.html" aria-current="page">Products</a>
+        <a href="care-guide.html">Care Guide</a>
+        <a href="about.html">About</a>
+      </nav>
+      <span class="header-tag">Educational project</span>
+    </div>
+  </header>
+  <main id="main" tabindex="-1">
+    <section class="page-hero">
+      <div class="container">
+        <nav class="breadcrumb" aria-label="Breadcrumb">
+          <a href="index.html">Home</a><span aria-hidden="true">/</span>
+          <a href="products.html">Products</a><span aria-hidden="true">/</span>
+          <span aria-current="page">Sensitive Gum Care</span>
+        </nav>
+      </div>
+    </section>
+
+    <section class="section product-section" aria-labelledby="pName">
+      <div class="container product-layout">
+        <div class="product-gallery">
+          <div class="gallery-main">
+            <img src="./assets/images/product-sensitive-gum.svg" alt="Darlie Sensitive Gum Care toothpaste tube in soft rose packaging" width="720" height="720">
+          </div>
+        </div>
+        <div class="product-info">
+          <span class="card-tag tag-rose">Sensitive</span>
+          <h1 id="pName">Sensitive Gum Care</h1>
+          <div class="p-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.9 out of 5 · 1,532 sample reviews</span></div>
+          <p class="p-short">Low-abrasion care for sensitive teeth and gums.</p>
+          <p class="p-desc">A soft, low-abrasion formula with botanical gum-care extracts helps calm sensitivity to cold and sweet while supporting healthy gums. Gentle enough for everyday brushing. This is a static product profile for a fictional student concept.</p>
+          <ul class="p-meta-list">
+            <li><img src="./assets/icons/leaf.svg" alt="" width="20" height="20"><span><strong>Care needs:</strong> Sensitive relief, gum care</span></li>
+            <li><img src="./assets/icons/shield.svg" alt="" width="20" height="20"><span><strong>Fluoride:</strong> Yes — fluoride helps strengthen exposed enamel and reduce sensitivity.</span></li>
+          </ul>
+
+          <h2>Reference sizes and sample price</h2>
+          <table class="spec-table">
+            <thead>
+              <tr><th scope="col">Reference size</th><th scope="col">Sample reference price</th></tr>
+            </thead>
+            <tbody>
+        <tr><td>120 g</td><td>€4.10 <span class="muted">(sample reference)</span></td></tr>
+        <tr><td>180 g</td><td>€5.60 <span class="muted">(sample reference)</span></td></tr>
+        <tr><td>2-pack · 120 g</td><td>€7.60 <span class="muted">(sample reference)</span></td></tr>
+            </tbody>
+          </table>
+          <p class="spec-note">Reference prices are sample data for this course project only. This static page does not sell products and has no cart, checkout or purchase button.</p>
+
+          <h2>Highlighted ingredients and efficacy</h2>
+          <p class="p-desc">Low-abrasion foam, botanical gum-care extracts and fluoride are the highlighted concept ingredients. Exact ingredients appear on the physical tube.</p>
+          <div class="benefit-grid">
+      <div class="benefit-item"><img src="./assets/icons/shield.svg" alt="" width="24" height="24"><div><strong>Sensitivity relief</strong><span>Helps reduce discomfort from cold, heat and sweet.</span></div></div>
+      <div class="benefit-item"><img src="./assets/icons/leaf.svg" alt="" width="24" height="24"><div><strong>Gum-care botanicals</strong><span>Gentle extracts support comfortable gums.</span></div></div>
+      <div class="benefit-item"><img src="./assets/icons/heart-small.svg" alt="" width="24" height="24"><div><strong>Low abrasion</strong><span>Soft foam cleans without irritating sensitive areas.</span></div></div>
+          </div>
+
+          <h2>Who it is for</h2>
+          <p class="p-desc">People with sensitivity to cold, heat or sweet, and tender gums. This is the recommended gentle choice in the concept range.</p>
+
+          <h2>How to use</h2>
+          <ol class="steps">
+      <li>Use twice daily for 2–4 weeks; sensitivity relief is gradual.</li>
+      <li>Use a soft-bristle brush with light pressure and avoid very hot or cold drinks right after brushing.</li>
+      <li>If pain persists or gums bleed repeatedly, book a dental check-up.</li>
+          </ol>
+
+          <div class="callout callout-rose"><img src="./assets/icons/leaf.svg" alt="" width="22" height="22"><p>This variant is our recommended choice for sensitive teeth and tender gums. If pain persists, see a dentist.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-mint" id="reviews" aria-labelledby="reviewsTitle">
+      <div class="container">
+        <h2 id="reviewsTitle">Customer reviews (static sample)</h2>
+        <div class="review-summary">
+          <span class="big">4.9</span><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>1,532 sample reviews · average 4.9 out of 5</span>
+        </div>
+        <ul class="review-list">
+      <li class="review-item">
+        <div class="review-head">
+          <strong>Hannah B. <span class="verified"><img src="./assets/icons/check.svg" alt="" width="14" height="14"> Verified sample review</span></strong>
+          <span class="review-date">2026-10-12</span>
+        </div>
+        <div class="review-head" style="margin-bottom:6px"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span class="muted" style="font-size:13px">5 / 5</span></div>
+        <p>Cold ice cream used to hurt. After a month the sensitivity is much lower and the taste is gentle.</p>
+      </li>
+      <li class="review-item">
+        <div class="review-head">
+          <strong>Ravi P. <span class="verified"><img src="./assets/icons/check.svg" alt="" width="14" height="14"> Verified sample review</span></strong>
+          <span class="review-date">2026-09-09</span>
+        </div>
+        <div class="review-head" style="margin-bottom:6px"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span class="muted" style="font-size:13px">5 / 5</span></div>
+        <p>My gums feel calmer and it does not sting. The rose-coloured tube is lovely.</p>
+      </li>
+      <li class="review-item">
+        <div class="review-head">
+          <strong>Lin Z. <span class="verified"><img src="./assets/icons/check.svg" alt="" width="14" height="14"> Verified sample review</span></strong>
+          <span class="review-date">2026-07-30</span>
+        </div>
+        <div class="review-head" style="margin-bottom:6px"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span class="muted" style="font-size:13px">4 / 5</span></div>
+        <p>Works well for sensitivity. I would love a larger 180 g option, which it does have.</p>
+      </li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="faqTitle">
+      <div class="container">
+        <h2 id="faqTitle">Frequently asked questions</h2>
+        <div class="faq-list">
+      <details class="faq-item">
+        <summary>How long until sensitivity improves?</summary>
+        <div class="faq-body"><p>Use twice daily for 2–4 weeks; sensitivity relief is gradual. Persistent pain should be checked by a dentist.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Does it contain fluoride?</summary>
+        <div class="faq-body"><p>Yes. Fluoride helps strengthen exposed enamel and reduce sensitivity.</p></div>
+      </details>
+      <details class="faq-item">
+        <summary>Can children use it?</summary>
+        <div class="faq-body"><p>For children, follow the age guidance on the tube and use a pea-sized amount under adult supervision.</p></div>
+      </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-mint" aria-labelledby="relatedTitle">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <h2 id="relatedTitle">Explore other products</h2>
+            <p class="section-sub">More static profiles to browse by care need.</p>
+          </div>
+          <a class="text-link" href="products.html">View all products</a>
+        </div>
+        <div class="product-grid">
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag ">Best seller</span>
+          <a href="product-fresh-mint.html" aria-label="View the Botanical Fresh Mint product profile">
+            <img src="./assets/images/product-fresh-mint.svg" alt="Darlie Botanical Fresh Mint toothpaste tube with green botanical accents" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-fresh-mint.html">Botanical Fresh Mint</a></h3>
+          <p class="card-meta">Cool botanical mint for long-lasting fresh breath.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.8 <span class="muted">(1,284 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-fresh-mint.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-blue">Night care</span>
+          <a href="product-overnight-repair.html" aria-label="View the Overnight Repair product profile">
+            <img src="./assets/images/product-overnight-repair.svg" alt="Darlie Overnight Repair toothpaste tube in calm blue packaging" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-overnight-repair.html">Overnight Repair</a></h3>
+          <p class="card-meta">Night-time botanical care that works while you sleep.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.6 <span class="muted">(642 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-overnight-repair.html">View product details</a></div>
+        </div>
+      </article>
+      <article class="product-card">
+        <div class="card-media">
+          <span class="card-tag tag-amber">Whitening</span>
+          <a href="product-sea-salt-whitening.html" aria-label="View the Sea Salt Whitening product profile">
+            <img src="./assets/images/product-sea-salt-whitening.svg" alt="Darlie Sea Salt Whitening toothpaste tube with blue botanical accents" width="400" height="400">
+          </a>
+        </div>
+        <div class="card-body">
+          <h3 class="card-title"><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></h3>
+          <p class="card-meta">Gentle sea-salt mineral care that lifts surface stains.</p>
+          <div class="card-rating"><span class="stars" aria-hidden="true"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"><img src="./assets/icons/star.svg" alt="" width="15" height="15"></span><span>4.7 <span class="muted">(986 sample reviews)</span></span></div>
+          <p class="card-spec">120 g · 180 g · 2-pack (120 g)</p>
+          <div class="card-cta"><a class="text-link" href="product-sea-salt-whitening.html">View product details</a></div>
+        </div>
+      </article>
+        </div>
+      </div>
+    </section>
+
+  </main>
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="logo" href="index.html">
+          <img src="./assets/icons/logo-mark.svg" alt="" width="38" height="38">
+          <span class="logo-text">Darlie<span class="logo-sub">Botanical Fresh</span></span>
+        </a>
+        <p>Darlie Botanical Fresh is a fictional student course project. This site is a static brand and oral-care education showcase — it does not sell products and has no checkout.</p>
+        <div class="footer-badges">
+          <span>No JavaScript</span><span>No forms</span><span>No online store</span>
+        </div>
+      </div>
+      <nav aria-label="Products">
+        <h3>Products</h3>
+        <ul>
+          <li><a href="product-fresh-mint.html">Botanical Fresh Mint</a></li>
+          <li><a href="product-overnight-repair.html">Overnight Repair</a></li>
+          <li><a href="product-sea-salt-whitening.html">Sea Salt Whitening</a></li>
+          <li><a href="product-sensitive-gum.html">Sensitive Gum Care</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Care guide">
+        <h3>Care guide</h3>
+        <ul>
+          <li><a href="care-guide.html#fresh-breath">Fresh breath</a></li>
+          <li><a href="care-guide.html#whitening">Whitening</a></li>
+          <li><a href="care-guide.html#gum-care">Gum care</a></li>
+          <li><a href="care-guide.html#sensitive-relief">Sensitive relief</a></li>
+          <li><a href="care-guide.html#overnight-repair">Overnight repair</a></li>
+          <li><a href="care-guide.html#knowledge">Brushing basics</a></li>
+        </ul>
+      </nav>
+      <nav aria-label="Project">
+        <h3>Project</h3>
+        <ul>
+          <li><a href="about.html">About this project</a></li>
+          <li><a href="./ACCESSIBILITY_REPORT.md">Accessibility report (Markdown)</a></li>
+          <li><a href="#main">Back to top</a></li>
+        </ul>
+      </nav>
+    </div>
+    <div class="container footer-bottom">
+      <span>© 2026 Darlie Botanical Fresh · Educational project</span>
+      <span>Static HTML + CSS · GitHub Pages ready</span>
+    </div>
+  </footer>
+</body>
+</html>
